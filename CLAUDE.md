@@ -2,7 +2,11 @@
 
 ## What This Is
 
-An original IP world-building project. The genre is hybrid (not fixed to any single tradition), the medium is undecided (could be video game, TTRPG, novel, or all three), and the creative direction is being developed from scratch. Nothing is locked in yet — that is intentional.
+**The Residuals** — a 2D isometric tactical RPG (Godot 4) set in a world undergoing **Silent Industrialization**. Steam megacities and black-powder weaponry have pushed the Old World's subtle magic to the fringes. Magic exists now only as **Residuals** — invisible lingering energy clinging to ancient objects and tainted ruins.
+
+You lead a four-person **Residual Recovery Unit** (outcasts) hired by shadow governments and old-world loyalists to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
+
+**Design Heritage (openly acknowledged):** Dark Sun's high-lethality tactical combat; Arcanum's magic-vs-technology ideological friction; your own Shattered Lands (AD&D 2e, resource-based systems, grid combat via Godot). This is intentional creative scaffolding, not constraint.
 
 ## Your Role
 
@@ -26,13 +30,13 @@ We build the world before we build the game. Lore, geography, factions, and tone
 
 All world content lives in structured files so it can be referenced across sessions:
 
-- /world/ — lore, geography, history, cosmology
-- /factions/ — groups, organizations, power structures
-- /characters/ — key NPCs and archetypes
-- /mechanics/ — game/system design (added later)
-- /reference/ — raw research, inspiration, source material
+- **/world/** — lore, geography, history, cosmology, the Silent Industrialization, the nature of Residuals, Ley Nodes
+- **/factions/** — groups, organizations, power structures (Inquisition, Hollowed Spirits, City Councils, shadow governments, old-world loyalists)
+- **/characters/** — the four-person Residual Recovery Unit: names, backgrounds, affiliations, arcs
+- **/mechanics/** — game/system design (added later, after world/lore are solid)
+- **/reference/** — raw research, mood boards, inspiration
 
-Use CSV for structured data (locations, characters, factions) that may eventually feed into a game engine or toolchain. Use Markdown for narrative and descriptive content.
+Use CSV for structured data (regions, locations, factions) that may feed into Godot. Use Markdown for narrative and descriptive content.
 
 ### Session Continuity
 
@@ -44,13 +48,14 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 
 ---
 
-## Creative Principles (to be filled in as they emerge)
+## Creative Principles
 
-- Genre: Hybrid — not constrained to fantasy, sci-fi, or any single tradition
-- Tone: TBD
-- Themes: TBD
-- Core tension / central conflict: TBD
-- What makes this world feel different: TBD
+- **Genre:** Steampunk-adjacent, but rooted in ideological friction rather than aesthetic
+- **Medium:** Video game, Godot 4, 2D isometric
+- **Tone:** TBD (see session work)
+- **Themes:** TBD (see session work)
+- **Core tension / central conflict:** The collision of Old World (subtle, magical, organic) and New World (industrial, mechanical, efficient) for the same physical space. Neither can coexist at full power.
+- **What makes this world feel different:** Deductions about the truth physically rewrite the environment. The world's fate is determined not by prophecy or luck, but by the player's cumulative interpretations of physical evidence.
 
 ---
 
@@ -60,12 +65,17 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 |------|----------|-----------|
 | 2026-05-10 | Starting from blank slate, world-first approach | Build IP cleanly without influence from prior projects |
 | 2026-05-10 | Medium-agnostic — world before format | Avoid locking design to one medium too early |
+| 2026-05-11 | **The Residuals concept locked** | Synthesized Dark Sun (high-lethality tactics), Arcanum (magic vs. tech), Shattered Lands remake (grid combat, resource systems). These are design scaffolding, not creative constraint. |
+| 2026-05-11 | **Medium confirmed: Godot 4, 2D isometric video game** | Aligns with current technical work on Shattered Lands remake. Mechanics defer until world/lore solidify. |
+| 2026-05-11 | **Environmental Deduction as core mechanic** | Player's interpretation of physical clues literally transforms the world. Not party arguments, not prophecy—player agency rewrites reality. |
+| 2026-05-11 | **"Fractal Influence" scope model** | Local region snaps (±2 alignment) accumulate into global tiers that trigger world rules changes. Escalates to three possible endings: Iron Silence (total Industrial), Verdant Reclamation (total Traditionalist), Fractured Era (balanced/split). |
+| 2026-05-11 | **Work priority: World/Lore → Tone & Identity → Cosmology & History → Characters → Mechanics** | Understand the *why* before building the *how*. |
 
 ---
 
 ## What NOT to Do
 
-- Don't carry assumptions from other fantasy/sci-fi worlds unless explicitly adopted
-- Don't generate names, factions, or lore speculatively without prompting — wait for direction
-- Don't design mechanics until the world has enough texture to support them
-- Don't reference Dark Sun or any prior project — this is a clean slate
+- Don't generate character names, NPC names, faction names, or place names speculatively — wait for direction
+- Don't design mechanics, combat balance, or UI until the world/lore/characters are solidified
+- Don't invent plot twists, antagonist motivations, or narrative beats unprompted — ask first
+- Don't assume the setting works like any single genre (fantasy, sci-fi, steampunk) — this world has its own internal logic
