@@ -1,54 +1,107 @@
 # Geography: The Regions and Landmarks
 
-## Map Layout
+## The Visual Core
 
-TBD — to be defined by you.
+**An airplane hanging from a forest canopy, chopped in two, surrounded by weeds and plants.**
 
-- How many distinct regions does the game cover?
-- What's the scale? A single continent? An empire? A world?
-- How are regions separated? Mountains? Oceans? Wasteland? Industrial corridors?
+This image defines the geography: a world where nature and machine are locked in an eternal, grinding collision. Neither side has won. Both are visible, both are present, and both are slowly consuming the other.
 
-## Major Regions (TBD)
+## Map Scale
+
+TBD — to be defined by you:
+
+- Is the game map a single region with multiple sub-locations? Or a continent with many regions?
+- What's the traversal scale? Can you walk from one location to another in minutes, or does it take in-game days?
+- Are locations separated by wilderness, industrial corridors, or both?
+
+## Geography Principles
+
+Based on the tone you've defined:
+
+1. **Patchwork terrain:** No monolithic "New World zones" or "Old World zones." Instead, a landscape fractured by the ongoing collision. A factory sits next to a forest. A city's outskirts decay into overgrown ruins. Industrial railways cut through sacred groves.
+
+2. **Decay and reclamation:** Wherever machines have stopped functioning, nature moves in. Vines choke smokestacks. Roots break concrete. But where machines are *active*, nature is pushed back, sometimes violently.
+
+3. **The "Subtle" landscape:** Ley Nodes aren't marked on any map. Sacred sites look abandoned or ordinary until you understand what they are. The Old World's presence is *felt*, not seen—a shimmer in the air near an ancient stone, a strange silence in a grove, an eerie bird song.
+
+## Regional Framework (TBD)
 
 Each region will have:
-- A name
-- A description (New World presence vs. Old World presence)
-- Ley Nodes or Residual sites within it
-- A city, ruin, or landmark
-- An alignment tipping point (the logging town / hidden grove from Gemini was a working example)
 
-Placeholder:
+| Element | Example | Notes |
+|---------|---------|-------|
+| Name | (TBD) | Reflect both its natural and industrial aspects |
+| Primary Feature | Logging town over hidden grove | The "Detective Site" where alignment shifts |
+| Ley Node(s) | (TBD) | Sacred site(s) within the region |
+| New World Presence | Factory, city outskirts, trade post | How industrialization manifests |
+| Old World Remnants | Ruins, wild forest, spirit sites | What the Old World left behind |
+| Environmental Aesthetic | Airplane in canopy; rotting machines; wild gardens | Specific visual markers |
+| Civilian Population | Mixed; families split by ideology | Human cost of the conflict |
 
-| Region | Type | New World Control | Old World Presence | Residual Sites |
-|--------|------|-------------------|--------------------|-----------------|
-| (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
+## The Hub City (TBD)
 
-## The Hub City
+The Residual Recovery Unit's base of operations. Questions to answer:
 
-TBD — to be defined by you.
+- **What's its name?**
+- **Who runs it?** City Council? Shadow government contact? Independent faction?
+- **Is it "safe"?** Neutral ground, or contested?
+- **What does it look like?** How does it shift visually as the world's alignment changes?
+- **Key locations:** Where do you get jobs? Buy gear? Gather rumors? Rest between missions?
 
-- The main settlement where the Residual Recovery Unit operates from
-- Where jobs are posted, gear is bought, rumors are heard
-- A landmark that shifts visually as the world's alignment changes
+### Alignment Shifts for the Hub
 
-Questions:
-- What's its name?
-- Who runs it? City Council? A mayor? Shadow government?
-- Is it already Industrialist, or balanced?
-- What does it look like?
+- **Traditionalist tilt:** More Old World refugees. Spirit sightings. Markets selling herbs and charms. Architecture covered in vines.
+- **Industrialist tilt:** More factories nearby. Stricter enforcement. Fewer "strange" people. A new police force or military presence.
+- **Balanced:** The hub feels tense, divided. Different districts represent different sides.
 
-## Wild Spaces
+## Regions (Framework to be Filled)
 
-TBD — to be defined by you.
+| # | Name | Type | Primary Feature | Ley Node | Alignment Shift Point |
+|---|------|------|-----------------|----------|----------------------|
+| 1 | (TBD) | Industrial/Wild | (TBD) | (TBD) | (TBD) |
+| 2 | (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
+| 3 | (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
+| 4 | (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
+| 5+ | (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
 
-- The places where the Old World still has full force
-- Where Ley Nodes might be hidden or destroyed
-- Where Hollowed Spirits roam (in the Traditionalist escalation path)
+### Design Notes for Regions
 
-## Industrial Zones
+- **At least one region should be mostly nature reclaiming machines** (like the airplane image)
+- **At least one region should be a sprawling industrial zone** (factory cluster, urban sprawl)
+- **At least one region should be a sacred site** (Ley Node under threat of industrialization)
+- **At least one region should be a city or trade hub** (civilian population caught in the middle)
 
-TBD — to be defined by you.
+## Key Locations (Examples, TBD)
 
-- Factories, mills, steam-powered infrastructure
-- Where the Iron-Clad Inquisition patrols (in the Traditionalist escalation path)
-- Places where Residuals are actively being "refined" into fuel
+### The Wrecked Airfield
+
+A crashed steam-airship or airplane from the early industrial age. Now reclaimed by forest. The hangar is overgrown; the runway is cracked and sprouting vines. Residuals cling to the broken machinery—fragments of the Old World's last attempt to use technology.
+
+**Deduction choice:** Do you believe the crash was sabotage (Old World spirits fighting back) or mechanical failure (proof that industrial tech is flawed)? Your answer shifts the region's alignment.
+
+### The Factory at the Grove's Edge
+
+A timber mill or ore refinery built at the border of an ancient sacred forest. The Ley Node is weakening as the factory operates. Workers don't understand why the machinery keeps "glitching" near the forest edge.
+
+**Deduction choice:** Is the forest actively resisting the factory, or is the factory failing because it's built on cursed ground? Your answer determines if the forest reclaims or the factory expands.
+
+### The Silent City
+
+An Old World city, mostly abandoned. Buildings are intact but empty. Nature is creeping in, but slowly—as if waiting for permission. Residuals linger in the architecture.
+
+**Deduction choice:** Did people flee, or were they driven out? Is the city salvageable, or should it be left to the forest? Your answer determines what the New World does with this place.
+
+## Wilderness & Danger
+
+TBD — What makes the "wild" areas dangerous?
+
+- **Hollowed Spirits** (in high-Traditionalist regions) — entities of destroyed sacred sites, angry and vengeful
+- **Unstable magic** — Residuals leaking uncontrolled from damaged Ley Nodes, causing environmental chaos
+- **Industrial hazards** — broken machinery, toxic runoff, unstable structures
+- **Desperate people** — refugees, bandits, people caught between worlds
+
+## Visual Motifs Across Geography
+
+- **Entropy:** Machines slowly being consumed by nature
+- **Collision:** Industrial and natural elements occupying the same space, neither dominant
+- **Intimacy of loss:** Small details showing human cost (a child's toy in a ruined house, a garden choked by smog, a spirit trapped in clockwork)
