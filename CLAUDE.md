@@ -79,6 +79,8 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-10-14 | **Protagonist didn't know they caused the disaster** | Someone has to tell them; uncovering why and how is a thread through the whole story. |
 | 2026-10-14 | **Residual + Ley Node is dangerous only under certain conditions** | Keeps the danger rare and specific; the conditions themselves are still open. |
 | 2026-10-14 | **The pair's fetish was broken by a betrayal** | Who betrayed whom is still open. |
+| 2026-10-14 | **The world blames the protagonist for the wrong reason; the Organization tells them the truth** | The bad reputation is real but misdirected. The Organization gives the true cause in order to bind the protagonist to them. |
+| 2026-10-14 | **The pair's New World–rooted member is the betrayer and is partly trapped in the fetish** | The betrayal cost them part of themselves. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

@@ -10,6 +10,10 @@ An organization dedicated to helping the protagonist's destroyed village recover
 
 An organization that only cares about **why** the disaster happened. It wants to exploit the cause for its own gain. It sees the village's destruction as an opportunity, and it sees the protagonist as an asset or a subject rather than someone to help.
 
+## Its Hold on the Protagonist
+
+The Organization is the one who tells the protagonist that they actually caused the disaster by bringing a Residual and a Ley Node together. The rest of the world blames the protagonist for the wrong reason. The Organization uses this true explanation to bind the protagonist to them.
+
 ## How the Truth Comes Out
 
 - The 4th companion (Old World, joins late) already knows what the organization really is

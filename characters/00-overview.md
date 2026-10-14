@@ -24,7 +24,9 @@ All are strangers to the protagonist, and they work together because every one o
 
 - **The wound:** They accidentally destroyed their home village. It was something they *did*, not something done to them.
 - **The cause:** The protagonist somehow brought a **Residual** and a **Ley Node** together, and that combination is dangerous. This is the "why" the Organization wants to exploit.
-- **They didn't know they did it.** Someone has to tell them. Finding out *why* and *how* it happened runs through the whole story.
+- **They didn't know they did it.** Finding out *why* and *how* it happened runs through the whole story.
+- **The world blames them for the wrong reason.** Their bad reputation is real, but people think they caused the disaster some other way. The true cause comes out later.
+- **The Organization is the one who tells them the truth.** They tell it to bind the protagonist to them, and only later does the manipulation become clear.
 - **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
 - **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
@@ -45,7 +47,8 @@ All are strangers to the protagonist, and they work together because every one o
   - **A vow:** a promise was made over the object, and the object holds them to it. Breaking it has a cost.
   - **Someone lives inside it:** something of one of them (a memory, a voice, a piece of self) is held in the object
 - **The fetish was broken by a betrayal**
-- Open: whose self is inside it, what the vow was, and who betrayed whom
+- **The one with New World roots is both the betrayer and the one partly trapped inside the fetish.** The betrayal cost them part of themselves.
+- Open: what the vow was, why they betrayed it, and whether the Old World–rooted partner knows the full story
 
 ## The 4th Companion (Old World)
 
@@ -56,6 +59,7 @@ All are strangers to the protagonist, and they work together because every one o
 ## Open Questions
 
 - Names, appearances, and personalities for everyone (no names until the user gives direction)
-- Who tells the protagonist they caused the disaster, and when
+- What the world wrongly believes the protagonist did
+- When in the story the Organization tells them the truth
 - Who the Survivor was to the protagonist
-- The Unexpected Pair: whose self is inside the fetish, what the vow was, and who betrayed whom
+- The Unexpected Pair: what the vow was, and why the New World–rooted one broke it
