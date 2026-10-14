@@ -4,7 +4,7 @@
 
 **The Residuals** — a 2D isometric tactical RPG (Godot 4) set in a world undergoing **Silent Industrialization**. Steam megacities and black-powder weaponry have pushed the Old World's subtle magic to the fringes. Magic exists now only as **Residuals** — invisible lingering energy clinging to ancient objects and tainted ruins.
 
-You lead a four-person **Residual Recovery Unit** (outcasts) hired by shadow governments and old-world loyalists to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
+You play a protagonist who gathers a **Residual Recovery Unit** of four outcast companions. The unit is hired by shadow governments and old-world loyalists to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
 
 **Design Heritage (openly acknowledged):** Dark Sun's high-lethality tactical combat; Arcanum's magic-vs-technology ideological friction; your own Shattered Lands (AD&D 2e, resource-based systems, grid combat via Godot). This is intentional creative scaffolding, not constraint.
 
@@ -32,7 +32,7 @@ All world content lives in structured files so it can be referenced across sessi
 
 - **/world/** — lore, geography, history, cosmology, the Silent Industrialization, the nature of Residuals, Ley Nodes
 - **/factions/** — groups, organizations, power structures (Inquisition, Hollowed Spirits, City Councils, shadow governments, old-world loyalists)
-- **/characters/** — the four-person Residual Recovery Unit: names, backgrounds, affiliations, arcs
+- **/characters/** — the protagonist and four companions: names, backgrounds, affiliations, arcs
 - **/mechanics/** — game/system design (added later, after world/lore are solid)
 - **/reference/** — raw research, mood boards, inspiration
 
@@ -52,8 +52,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 
 - **Genre:** Steampunk-adjacent, but rooted in ideological friction rather than aesthetic
 - **Medium:** Video game, Godot 4, 2D isometric
-- **Tone:** TBD (see session work)
-- **Themes:** TBD (see session work)
+- **Tone:** Melancholic and ominous. Hope shows up only through deliberate player action. Nausicaä-inspired: nature reclaims machines in some places, machines overpower nature in others. The New World is indifferent and grinding, not villainous. See `world/tone-and-identity.md`.
+- **Themes:** The cost of change; obsolescence; the human cost (civilians caught between sides, families split); loss of identity.
+- **Central image:** An airplane hanging from a forest canopy, chopped in two, overgrown with weeds.
 - **Core tension / central conflict:** The collision of Old World (subtle, magical, organic) and New World (industrial, mechanical, efficient) for the same physical space. Neither can coexist at full power.
 - **What makes this world feel different:** Deductions about the truth physically rewrite the environment. The world's fate is determined not by prophecy or luck, but by the player's cumulative interpretations of physical evidence.
 
@@ -70,6 +71,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-05-11 | **Environmental Deduction as core mechanic** | Player's interpretation of physical clues literally transforms the world. Not party arguments, not prophecy—player agency rewrites reality. |
 | 2026-05-11 | **"Fractal Influence" scope model** | Local region snaps (±2 alignment) accumulate into global tiers that trigger world rules changes. Escalates to three possible endings: Iron Silence (total Industrial), Verdant Reclamation (total Traditionalist), Fractured Era (balanced/split). |
 | 2026-05-11 | **Work priority: World/Lore → Tone & Identity → Cosmology & History → Characters → Mechanics** | Understand the *why* before building the *how*. |
+| 2026-05-11 | **Tone & identity set** | Melancholic and ominous, Nausicaä-inspired, central image is the split airplane in the canopy. Themes: cost of change, obsolescence, loss of identity. |
+| 2026-10-14 | **Party = protagonist + 4 companions; leadership is earned** | Recruited Mass Effect style for needed skills. Order: New World → unexpected pair (both conflicted, one Old World root, one New World root) → late-game Old World (fixed, already specialized). Departures are permanent. |
+| 2026-10-14 | **Protagonist accidentally destroyed their home village** | Bad reputation, lost legitimacy; story is redemption and maybe finding a new home. A Survivor of the disaster introduces the first companion, then dies. |
+| 2026-10-14 | **The Organization exploits the disaster** | The protagonist believes it exists to help the village recover; it actually wants the cause of the disaster for its own gain. The 4th companion reveals the truth gradually. |
 
 ---
 

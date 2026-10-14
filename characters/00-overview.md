@@ -1,32 +1,55 @@
-# Characters: The Residual Recovery Unit
-
-## Overview
-
-The game's party: a four-person team of outcasts hired to recover Residuals.
-
-Each character will have:
-- A name and background
-- A reason they're an outcast
-- Which side (Old World or New World) they naturally lean toward
-- Their kit / what they bring to the team (combat, scouting, sensing, etc.)
-- Their arc — how their allegiance might shift as the world's alignment changes
-- Why they might leave the party (only Old World members leave if the world goes too Industrialist, only New World members leave if it goes too Traditionalist — or both if pushed to extremes)
+# Characters: The Protagonist and the Residual Recovery Unit
 
 ## Party Structure
 
-| Member | Role | Affiliation | Status |
-|--------|------|-------------|--------|
-| (TBD) | (TBD) | (TBD) | TBD |
-| (TBD) | (TBD) | (TBD) | TBD |
-| (TBD) | (TBD) | (TBD) | TBD |
-| (TBD) | (TBD) | (TBD) | TBD |
+**1 protagonist + 4 companions.** The protagonist starts with no authority. They earn leadership by gathering the team, much like recruiting a crew in Mass Effect, and recruit companions for the specific skills the job needs.
 
-## Design Principles
+All characters start out general and specialize through play. The exception is the fourth companion, who joins late and is already specialized.
 
-- Each character should have a distinct skill that feeds into the "Detective" gameplay (e.g., one can sense object histories, one can read environments for danger, one can decode industrial blueprints, one can commune with spirits)
-- Their personal stakes should tie them to the world's alignment — they aren't neutral observers
-- At least one Old World character, at least one New World character, to represent the internal tension
+When a companion leaves because the world tipped too far against them, the loss is **permanent and painful**. They don't come back.
 
-## To be filled in
+## Recruitment Order
 
-Names, backgrounds, kits, arcs — all waiting for your direction.
+| Order | Ideology | Origin | How They're Met |
+|-------|----------|--------|-----------------|
+| Protagonist | Player-shaped | Partially defined (see below) | — |
+| 1st | New World | TBD | Introduced by the Survivor (see below) |
+| 2nd | Conflicted | Old World roots | Met together with the 3rd as an "unexpected pair" |
+| 3rd | Conflicted | New World roots | Met together with the 2nd |
+| 4th | Old World (firm, fixed) | TBD | Joins late, already specialized |
+
+All are strangers to the protagonist, and they work together because every one of them is an outcast. The 2nd and 3rd already know each other.
+
+## The Protagonist
+
+- **The wound:** They accidentally destroyed their home village. It was something they *did*, not something done to them.
+- **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
+- **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
+- **Belief at the start:** They trust an organization they think exists to help the village recover (see `/factions/the-organization.md`).
+
+## The Survivor (Prior Contact)
+
+- Someone who survived the village disaster
+- Introduces the protagonist to the 1st companion
+- Then dies, most likely from the after-effects of the disaster
+- Narrative function: the protagonist's last living link to home, and an early, personal proof of what the accident cost
+
+## The Unexpected Pair (2nd & 3rd)
+
+- One has Old World roots and one has New World roots. Both are conflicted.
+- They're bound by something *stranger* than friendship or circumstance. **Working direction, not yet confirmed:** a *fetish* (a spirit-charged object) ties them together.
+- See the open questions in the session notes
+
+## The 4th Companion (Old World)
+
+- Firm in their beliefs and already specialized when they join
+- **Already knows what the organization really is.** They reveal it to the protagonist and the party gradually, "all in good time," rather than in one dump.
+- Their late arrival is part of what drives the organization reveal
+
+## Open Questions
+
+- Names, appearances, and personalities for everyone (no names until the user gives direction)
+- What exactly the protagonist did to destroy the village
+- Who the Survivor was to the protagonist
+- The nature of the bond between the Unexpected Pair
+- The protagonist's gender: player-chosen or fixed?
