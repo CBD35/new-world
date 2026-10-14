@@ -37,6 +37,17 @@ Sacred sites—nexuses of concentrated Residual energy. They might be ancient te
 - A suppressed Ley Node doesn't vanish—it simply stops being a source of power and becomes inert
 - Awakening or cleansing a Ley Node is one of the story goals (and depends on player choices)
 
+## Residual + Ley Node: A Dangerous Combination (Locked)
+
+When a Residual and a Ley Node come together, the result can be catastrophic. This is what destroyed the protagonist's home village, and it's the secret the Organization wants to exploit.
+
+### Open Questions
+
+- Is it *always* dangerous, or only under certain conditions (a particular kind of Residual, a damaged node, the wrong person doing it)?
+- What actually happens? An explosion, a surge of wild magic, reality tearing, something else?
+- Does anyone else know about it? Is it forgotten Old World knowledge, a taboo, or something nobody has seen before?
+- Could the combination be *controlled*? (If so, that's exactly what makes it worth exploiting.)
+
 ## How Does Magic Work Now?
 
 Magic in this world requires Residual energy to manifest. It is:

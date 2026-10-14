@@ -23,6 +23,8 @@ All are strangers to the protagonist, and they work together because every one o
 ## The Protagonist
 
 - **The wound:** They accidentally destroyed their home village. It was something they *did*, not something done to them.
+- **The cause:** The protagonist somehow brought a **Residual** and a **Ley Node** together, and that combination is dangerous. This is the "why" the Organization wants to exploit.
+- **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
 - **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
 - **Belief at the start:** They trust an organization they think exists to help the village recover (see `/factions/the-organization.md`).
@@ -37,8 +39,11 @@ All are strangers to the protagonist, and they work together because every one o
 ## The Unexpected Pair (2nd & 3rd)
 
 - One has Old World roots and one has New World roots. Both are conflicted.
-- They're bound by something *stranger* than friendship or circumstance. **Working direction, not yet confirmed:** a *fetish* (a spirit-charged object) ties them together.
-- See the open questions in the session notes
+- They're bound by a **fetish**, a spirit-charged object. The bond combines three elements:
+  - **Split in two:** the fetish is broken, each of them carries half, and the halves pull toward each other
+  - **A vow:** a promise was made over the object, and the object holds them to it. Breaking it has a cost.
+  - **Someone lives inside it:** something of one of them (a memory, a voice, a piece of self) is held in the object
+- Open: whose self is inside it, what the vow was, and what broke the fetish
 
 ## The 4th Companion (Old World)
 
@@ -49,7 +54,6 @@ All are strangers to the protagonist, and they work together because every one o
 ## Open Questions
 
 - Names, appearances, and personalities for everyone (no names until the user gives direction)
-- What exactly the protagonist did to destroy the village
+- How the protagonist brought the Residual and the Ley Node together: on purpose, by carelessness, or without knowing it
 - Who the Survivor was to the protagonist
-- The nature of the bond between the Unexpected Pair
-- The protagonist's gender: player-chosen or fixed?
+- The Unexpected Pair: whose self is inside the fetish, what the vow was, and what broke it

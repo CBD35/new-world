@@ -75,6 +75,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-10-14 | **Party = protagonist + 4 companions; leadership is earned** | Recruited Mass Effect style for needed skills. Order: New World → unexpected pair (both conflicted, one Old World root, one New World root) → late-game Old World (fixed, already specialized). Departures are permanent. |
 | 2026-10-14 | **Protagonist accidentally destroyed their home village** | Bad reputation, lost legitimacy; story is redemption and maybe finding a new home. A Survivor of the disaster introduces the first companion, then dies. |
 | 2026-10-14 | **The Organization exploits the disaster** | The protagonist believes it exists to help the village recover; it actually wants the cause of the disaster for its own gain. The 4th companion reveals the truth gradually. |
+| 2026-10-14 | **Disaster cause: Residual + Ley Node together** | The combination is dangerous; the protagonist triggered it. This ties the protagonist's personal wound to the world's central conflict. |
+| 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
+| 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
 ---
 
