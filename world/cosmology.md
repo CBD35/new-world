@@ -41,9 +41,11 @@ Sacred sites—nexuses of concentrated Residual energy. They might be ancient te
 
 When a Residual and a Ley Node come together, the result can be catastrophic. This is what destroyed the protagonist's home village, and it's the secret the Organization wants to exploit.
 
+**It is only dangerous under certain conditions (locked).** Most of the time, a Residual near a Ley Node is harmless.
+
 ### Open Questions
 
-- Is it *always* dangerous, or only under certain conditions (a particular kind of Residual, a damaged node, the wrong person doing it)?
+- What are the conditions? (For example: a particular kind of Residual, a damaged or awakened node, a particular person, timing, or something about the place)
 - What actually happens? An explosion, a surge of wild magic, reality tearing, something else?
 - Does anyone else know about it? Is it forgotten Old World knowledge, a taboo, or something nobody has seen before?
 - Could the combination be *controlled*? (If so, that's exactly what makes it worth exploiting.)

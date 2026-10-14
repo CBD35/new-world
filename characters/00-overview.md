@@ -24,6 +24,7 @@ All are strangers to the protagonist, and they work together because every one o
 
 - **The wound:** They accidentally destroyed their home village. It was something they *did*, not something done to them.
 - **The cause:** The protagonist somehow brought a **Residual** and a **Ley Node** together, and that combination is dangerous. This is the "why" the Organization wants to exploit.
+- **They didn't know they did it.** Someone has to tell them. Finding out *why* and *how* it happened runs through the whole story.
 - **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
 - **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
@@ -43,7 +44,8 @@ All are strangers to the protagonist, and they work together because every one o
   - **Split in two:** the fetish is broken, each of them carries half, and the halves pull toward each other
   - **A vow:** a promise was made over the object, and the object holds them to it. Breaking it has a cost.
   - **Someone lives inside it:** something of one of them (a memory, a voice, a piece of self) is held in the object
-- Open: whose self is inside it, what the vow was, and what broke the fetish
+- **The fetish was broken by a betrayal**
+- Open: whose self is inside it, what the vow was, and who betrayed whom
 
 ## The 4th Companion (Old World)
 
@@ -54,6 +56,6 @@ All are strangers to the protagonist, and they work together because every one o
 ## Open Questions
 
 - Names, appearances, and personalities for everyone (no names until the user gives direction)
-- How the protagonist brought the Residual and the Ley Node together: on purpose, by carelessness, or without knowing it
+- Who tells the protagonist they caused the disaster, and when
 - Who the Survivor was to the protagonist
-- The Unexpected Pair: whose self is inside the fetish, what the vow was, and what broke it
+- The Unexpected Pair: whose self is inside the fetish, what the vow was, and who betrayed whom
