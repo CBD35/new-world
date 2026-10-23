@@ -8,9 +8,11 @@ An organization dedicated to helping the protagonist's destroyed village recover
 
 ## What It Actually Is
 
-**The Organization caused the disaster that destroyed the protagonist's village.** It started the accident, which involved a Residual and a Ley Node coming together under dangerous conditions. To avoid responsibility, it spread the lie that the protagonist was to blame.
+**The Organization deliberately caused the disaster that destroyed the protagonist's village.** It brought a Residual and a Ley Node together under dangerous conditions. To avoid responsibility, it spread the lie that the protagonist was to blame.
 
-The protagonist had been experimenting with mixing Old World and New World materials, a forbidden practice. That gave the lie its cover, so the village, the wider world, and the protagonist all believe it.
+The protagonist had been experimenting with mixing Old World and New World materials, a forbidden practice. **Someone was pushing them to experiment** so the cover would be ready. The experiment played no part in the disaster, but it made the lie believable, so the village, the wider world, and the protagonist all believe it.
+
+**It kills to protect the lie.** The protagonist's childhood companion survived the disaster, suspected the truth, and was killed for it.
 
 The Organization's interest is in the disaster itself: what caused it and how to exploit it for its own gain. It sees the protagonist as a scapegoat and an asset, not someone to help.
 
@@ -25,8 +27,8 @@ The Organization "confirms" the protagonist's guilt while presenting itself as t
 
 ## Open Questions
 
-- Did the Organization cause the disaster on purpose, or was it their own experiment gone wrong?
-- Did the protagonist's experiment play any part, or was it purely a cover?
+- Who pushed the protagonist to experiment? Are they a member of the Organization?
+- Why this village? What made it the target?
 - What does the Organization want to do with what it learned from the disaster?
 - Where does it sit politically: New World, Old World, or neither?
 - Is it one of the "shadow governments" that hires Residual Recovery Units, or something else?

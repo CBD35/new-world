@@ -25,7 +25,8 @@ All are strangers to the protagonist, and they work together because every one o
 - **The wound:** Their home village was destroyed, and they believe they caused it. **They didn't.**
 - **What they were really doing:** Experimenting with mixing Old World and New World materials, which is a forbidden practice. There was an accident.
 - **What everyone believes:** That the protagonist's experiment caused the disaster. The protagonist is made to believe this too.
-- **The truth:** **The Organization started the accident.** To get away with it, they spread the lie that the protagonist was responsible. The protagonist's experiment was a convenient cover.
+- **The truth:** **The Organization caused the disaster on purpose.** To get away with it, they spread the lie that the protagonist was responsible. The protagonist's experiment played **no part**. It was purely a cover.
+- **The cover was arranged.** **Someone was pushing the protagonist to experiment** so the cover would hold. Who that was is still open.
 - **The Organization's hold:** They "confirm" the protagonist's guilt and present themselves as the ones helping the village recover. The protagonist trusts the very group that destroyed their home and framed them.
 - **The cause:** The disaster involved a **Residual** and a **Ley Node** coming together under dangerous conditions (see `/world/cosmology.md`).
 - Uncovering what really happened runs through the whole story. The 4th companion helps reveal it.
@@ -39,8 +40,8 @@ All are strangers to the protagonist, and they work together because every one o
 - The protagonist's **childhood companion**
 - Survived the village disaster
 - Introduces the protagonist to the 1st companion
-- Then dies, most likely from the after-effects of the disaster
-- Narrative function: the protagonist's last living link to home, and an early, personal proof of what the accident cost
+- **Suspected the truth, and was killed for it.** It may look like the after-effects of the disaster, but it was murder.
+- Narrative function: the protagonist's last living link to home, the first sign that the official story is false, and the first person the Organization kills to protect the lie
 
 ## The Unexpected Pair (2nd & 3rd)
 
@@ -65,7 +66,7 @@ All are strangers to the protagonist, and they work together because every one o
 ## Open Questions
 
 - Names, appearances, and personalities for everyone (no names until the user gives direction)
-- Did the protagonist's experiment contribute to the disaster at all, or was it purely a cover?
-- Did the Organization cause the disaster on purpose, or was it their own experiment gone wrong?
-- Does the Survivor (childhood companion) know or suspect the truth before they die?
-- The Unexpected Pair: what "greater good" justified the betrayal
+- Who pushed the protagonist to experiment? (A mentor, a friend, an Organization agent, someone the protagonist still trusts?)
+- Does the childhood companion's death look like the disaster's after-effects, or like something else? Does the protagonist find out it was murder, and when?
+- Did the childhood companion leave a hint behind?
+- The Unexpected Pair: what "greater good" justified the betrayal (**parked** until more world-building is done)
