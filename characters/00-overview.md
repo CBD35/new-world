@@ -22,11 +22,13 @@ All are strangers to the protagonist, and they work together because every one o
 
 ## The Protagonist
 
-- **The wound:** They accidentally destroyed their home village. It was something they *did*, not something done to them.
-- **The cause:** The protagonist somehow brought a **Residual** and a **Ley Node** together, and that combination is dangerous. This is the "why" the Organization wants to exploit.
-- **They didn't know they did it.** Finding out *why* and *how* it happened runs through the whole story.
-- **The world blames them for the wrong reason.** Their bad reputation is real, but people think they caused the disaster some other way. The true cause comes out later.
-- **The Organization is the one who tells them the truth.** They tell it to bind the protagonist to them, and only later does the manipulation become clear.
+- **The wound:** Their home village was destroyed, and they believe they caused it. **They didn't.**
+- **What they were really doing:** Experimenting with mixing Old World and New World materials, which is a forbidden practice. There was an accident.
+- **What everyone believes:** That the protagonist's experiment caused the disaster. The protagonist is made to believe this too.
+- **The truth:** **The Organization started the accident.** To get away with it, they spread the lie that the protagonist was responsible. The protagonist's experiment was a convenient cover.
+- **The Organization's hold:** They "confirm" the protagonist's guilt and present themselves as the ones helping the village recover. The protagonist trusts the very group that destroyed their home and framed them.
+- **The cause:** The disaster involved a **Residual** and a **Ley Node** coming together under dangerous conditions (see `/world/cosmology.md`).
+- Uncovering what really happened runs through the whole story. The 4th companion helps reveal it.
 - **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
 - **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
@@ -34,7 +36,8 @@ All are strangers to the protagonist, and they work together because every one o
 
 ## The Survivor (Prior Contact)
 
-- Someone who survived the village disaster
+- The protagonist's **childhood companion**
+- Survived the village disaster
 - Introduces the protagonist to the 1st companion
 - Then dies, most likely from the after-effects of the disaster
 - Narrative function: the protagonist's last living link to home, and an early, personal proof of what the accident cost
@@ -48,7 +51,10 @@ All are strangers to the protagonist, and they work together because every one o
   - **Someone lives inside it:** something of one of them (a memory, a voice, a piece of self) is held in the object
 - **The fetish was broken by a betrayal**
 - **The one with New World roots is both the betrayer and the one partly trapped inside the fetish.** The betrayal cost them part of themselves.
-- Open: what the vow was, why they betrayed it, and whether the Old World–rooted partner knows the full story
+- **The vow:** to stay loyal to each other above any faction
+- **Why the New World–rooted one broke it:** they believed it served a greater good
+- **The Old World–rooted partner knows the full story and stays anyway**
+- Open: what "greater good" the betrayer chose over the partner, and how the betrayal broke the fetish and trapped part of them
 
 ## The 4th Companion (Old World)
 
@@ -59,7 +65,7 @@ All are strangers to the protagonist, and they work together because every one o
 ## Open Questions
 
 - Names, appearances, and personalities for everyone (no names until the user gives direction)
-- What the world wrongly believes the protagonist did
-- When in the story the Organization tells them the truth
-- Who the Survivor was to the protagonist
-- The Unexpected Pair: what the vow was, and why the New World–rooted one broke it
+- Did the protagonist's experiment contribute to the disaster at all, or was it purely a cover?
+- Did the Organization cause the disaster on purpose, or was it their own experiment gone wrong?
+- Does the Survivor (childhood companion) know or suspect the truth before they die?
+- The Unexpected Pair: what "greater good" justified the betrayal
