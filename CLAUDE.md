@@ -85,6 +85,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-10-23 | **The disaster was deliberate; the protagonist's experiment was purely a cover** | The protagonist's childhood companion, duped by the Organization, encouraged the experiments. Dying afterward, they grew suspicious and were killed before they could reveal the truth. |
 | 2026-10-23 | **The Survivor was the protagonist's childhood companion, killed for suspecting the truth** | Supersedes "dies from the disaster's after-effects." It's the first sign the official story is false. |
 | 2026-10-23 | **The pair's vow: loyalty to each other above any faction** | The New World–rooted one broke it for what they believed was the greater good. The Old World–rooted partner knows and stays anyway. |
+| 2026-11-12 | **Residuals are imprints of memory and identity mixed with the world's life force** | Ties magic to the "loss of identity" theme, and explains how the pair's fetish can hold part of a person. |
+| 2026-11-12 | **Ley Nodes are thresholds between the world and those memories, often tied to great events and their scars** | Gives the Residual + Ley Node danger a natural shape. |
+| 2026-11-12 | **Magic is disappearing three ways: refined into fuel, driven out by machinery, and eroded by disbelief** | Disbelief damages the skeptic's memory of seeing magic, so the loss feeds itself. |
+| 2026-11-12 | **Magic is aware but only energy; it can't control consequences** | Whether magic is conscious, and whether we should care for it, is an open debate in the world, including inside the Organization. The game doesn't settle it. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
