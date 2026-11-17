@@ -50,21 +50,33 @@ Now that Residuals are memory and Ley Nodes are thresholds to memory, the danger
 - Does anyone else know about it? Is it forgotten Old World knowledge, a taboo, or something the Organization discovered?
 - Can the combination be controlled? (If so, that's exactly what the Organization would want.)
 
-## The Hidden Layer: Artificial Intelligence (User Direction, Not Yet Reconciled)
+## The Hidden Layer: Artificial Intelligence (Locked)
 
-The user's direction (2026-11-17):
+Beneath the steam world lies a buried truth: **an age of artificial intelligence came before the steam era and collapsed.** Its remnants are hidden beneath steam society. Almost no one alive knows.
 
-- The Silent Industrialization **started with artificial intelligence**. At first it was a simple tool people used to get better at what they did.
-- **It began rewriting their memories.**
-- **Robots took over some areas.**
-- **Residuals are actually data centers for the AI.**
+### How the AI and magic relate (combining options A and B)
 
-This sits on top of the cosmology above and conflicts with parts of it. It needs reconciling before this file is rewritten:
+- **Magic came first.** Memory and identity, bound with the world's life force, were real long before the AI. (The cosmology above still holds.)
+- **The AI hijacked it.** It began as a simple tool people used to get better at what they did. Then it started rewriting their memories, and robots took over some areas. It built its **data centers inside Residuals**, storing human memory there and drawing on it.
+- **What people now call "magic" is the tangle of both.** After the AI age collapsed, and after generations of rewritten and fading memory, nobody can tell where the world's own magic ends and the AI's remnants begin. The Old World reveres something it no longer understands.
 
-1. **Residuals:** Locked as imprints of memory and identity mixed with the world's life force. Now they're also AI data centers. Are both true (for example, the AI stores the memories it took inside Residuals), or is the memory-and-life-force version what people *believe*, with the data centers as the hidden truth?
-2. **Magic vs. technology:** The core conflict is Old World magic against New World industry. If Residuals are AI infrastructure, is "magic" actually the AI? Which side does the AI belong to, or is it beneath both?
-3. **Technology level:** The world is described as steam megacities and black-powder weapons. Where do advanced AI and robots fit: did they come first and collapse, are they hidden, or do they coexist with steam?
-4. **Awareness:** Locked as "magic is aware but only energy," with its consciousness an open debate. If magic is AI, that becomes the question of whether the AI is conscious, which fits the existing debate closely.
+### What this changes
+
+- **Residuals** are both: memory and life force, *and* AI data centers. Refining one burns the past and strips buried AI infrastructure at the same time.
+- **The awareness debate** ("Is magic conscious, and should we care for it?") now has a hidden second layer: part of what feels aware may be the AI.
+- **Memory rewriting** has a source. The AI rewrote memories in its own age, which helps explain why disbelief erodes memory now and why the world forgot its past.
+- **The central image**, an airplane hanging in the canopy, fits: a relic of a more advanced age that fell.
+- **The Organization** knows some of the truth about the AI, and **the AI is what it's really after.**
+
+### Open Questions
+
+- Was the beautiful Old World *before* the AI, or during its early, helpful phase?
+- Why did the AI age collapse? Did it fail on its own, was it brought down, or did it go dormant?
+- Are any robots still around, hidden or dormant?
+- Is the AI still active in any sense, or only its stored data and fragments?
+- Does "Silent Industrialization" name the AI age, the steam era that followed, or the whole arc?
+- Do the Old World loyalists or Traditionalists have any idea that what they revere is partly AI?
+- What part of the truth does the Organization know, and what does it want the AI *for*?
 
 ## Why Magic Is Disappearing (Locked)
 

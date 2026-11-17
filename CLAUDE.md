@@ -2,7 +2,7 @@
 
 ## What This Is
 
-**The Residuals** — a 2D isometric tactical RPG (Godot 4) set in a world undergoing **Silent Industrialization**. Steam megacities and black-powder weaponry have pushed the Old World's subtle magic to the fringes. Magic exists now only as **Residuals** — invisible lingering energy clinging to ancient objects and tainted ruins.
+**The Residuals** — a 2D isometric tactical RPG (Godot 4) set in a world undergoing **Silent Industrialization**. Steam megacities and black-powder weaponry have pushed the Old World's subtle magic to the fringes. Magic exists now only as **Residuals** — invisible lingering energy clinging to ancient objects and tainted ruins. Beneath it all lie the hidden remnants of a collapsed **AI age** that came before the steam era (see `world/cosmology.md` → *The Hidden Layer*).
 
 You play a protagonist who gathers a **Residual Recovery Unit** of four outcast companions. The unit is hired by shadow governments and old-world loyalists to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
 
@@ -92,7 +92,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-17 | **A Residual + Ley Node catastrophe floods memory into the world** | This is what destroyed the village. |
 | 2026-11-17 | **The Organization shapes the protagonist's memory** | It uses memory and Residuals, not just persuasion, so the protagonist genuinely remembers causing the disaster. |
 | 2026-11-17 | **The Old World was beautiful** | Parks, buildings, greenery, people and children out in the open. |
-| 2026-11-17 | **Direction, not yet reconciled: the Silent Industrialization began with AI; Residuals are AI data centers** | AI started as a helpful tool, began rewriting memories, and robots took over some areas. Conflicts with earlier locked lore; see `world/cosmology.md` → *The Hidden Layer*. |
+| 2026-11-17 | **The AI age came before the steam era and collapsed; its remnants are hidden beneath steam society** | The AI began as a helpful tool, started rewriting memories, and robots took over some areas. The central image of the fallen airplane fits a fallen advanced age. |
+| 2026-11-17 | **Magic came first; the AI hijacked it (A + B)** | The AI built its data centers inside Residuals. What people now call "magic" is a tangle of the world's memory-magic and the AI's remnants, and nobody can tell them apart. |
+| 2026-11-17 | **The Organization knows some of the truth about the AI, and the AI is what it's really after** | Its interest in the disaster serves that goal. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
