@@ -39,14 +39,32 @@ When a Residual and a Ley Node come together, the result can be catastrophic. Th
 
 **It is only dangerous under certain conditions.** Most of the time, a Residual near a Ley Node is harmless.
 
-Now that Residuals are memory and Ley Nodes are thresholds to memory, the danger has a natural shape: a fragment of memory and identity meeting an open door to more of it. *What* happens is still open.
+Now that Residuals are memory and Ley Nodes are thresholds to memory, the danger has a natural shape: a fragment of memory and identity meeting an open door to more of it.
+
+**What happens (locked): memory floods into the world.** When the conditions are met, stored memory pours through the threshold and overwhelms the present. This is what destroyed the protagonist's village.
 
 ### Open Questions
 
 - What are the conditions? (A particular kind of Residual, a damaged or awakened node, a particular person, timing, something about the place)
-- What actually happens? Memory flooding back into the world, people losing who they are, the land rewritten, something else?
+- What does a memory flood look and feel like? Do people lose their own memories, take on others', or see the past overlaid on the present? Does the land physically change?
 - Does anyone else know about it? Is it forgotten Old World knowledge, a taboo, or something the Organization discovered?
 - Can the combination be controlled? (If so, that's exactly what the Organization would want.)
+
+## The Hidden Layer: Artificial Intelligence (User Direction, Not Yet Reconciled)
+
+The user's direction (2026-11-17):
+
+- The Silent Industrialization **started with artificial intelligence**. At first it was a simple tool people used to get better at what they did.
+- **It began rewriting their memories.**
+- **Robots took over some areas.**
+- **Residuals are actually data centers for the AI.**
+
+This sits on top of the cosmology above and conflicts with parts of it. It needs reconciling before this file is rewritten:
+
+1. **Residuals:** Locked as imprints of memory and identity mixed with the world's life force. Now they're also AI data centers. Are both true (for example, the AI stores the memories it took inside Residuals), or is the memory-and-life-force version what people *believe*, with the data centers as the hidden truth?
+2. **Magic vs. technology:** The core conflict is Old World magic against New World industry. If Residuals are AI infrastructure, is "magic" actually the AI? Which side does the AI belong to, or is it beneath both?
+3. **Technology level:** The world is described as steam megacities and black-powder weapons. Where do advanced AI and robots fit: did they come first and collapse, are they hidden, or do they coexist with steam?
+4. **Awareness:** Locked as "magic is aware but only energy," with its consciousness an open debate. If magic is AI, that becomes the question of whether the AI is conscious, which fits the existing debate closely.
 
 ## Why Magic Is Disappearing (Locked)
 

@@ -18,6 +18,8 @@ The Organization's interest is in the disaster itself: what caused it and how to
 
 ## Its Hold on the Protagonist
 
+**It shapes the protagonist's memory.** The Organization doesn't rely only on persuasion. It uses how memory and Residuals work to shape what the protagonist remembers, so the protagonist genuinely recalls causing the disaster.
+
 The Organization "confirms" the protagonist's guilt while presenting itself as the group helping the village recover. The protagonist feels both guilty and indebted, and trusts the people who destroyed their home and framed them.
 
 ## How the Truth Comes Out

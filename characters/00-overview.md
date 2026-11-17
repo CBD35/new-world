@@ -24,7 +24,7 @@ All are strangers to the protagonist, and they work together because every one o
 
 - **The wound:** Their home village was destroyed, and they believe they caused it. **They didn't.**
 - **What they were really doing:** Experimenting with mixing Old World and New World materials, which is a forbidden practice. There was an accident.
-- **What everyone believes:** That the protagonist's experiment caused the disaster. The protagonist is made to believe this too.
+- **What everyone believes:** That the protagonist's experiment caused the disaster. The protagonist believes it too, because **the Organization used memory and Residuals to shape what they remember**.
 - **The truth:** **The Organization caused the disaster on purpose.** To get away with it, they spread the lie that the protagonist was responsible. The protagonist's experiment played **no part**. It was purely a cover.
 - **The cover was arranged.** The protagonist's **childhood companion** encouraged the experiments, after being duped by the Organization (see The Survivor below).
 - **The Organization's hold:** They "confirm" the protagonist's guilt and present themselves as the ones helping the village recover. The protagonist trusts the very group that destroyed their home and framed them.

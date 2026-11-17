@@ -89,6 +89,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-12 | **Ley Nodes are thresholds between the world and those memories, often tied to great events and their scars** | Gives the Residual + Ley Node danger a natural shape. |
 | 2026-11-12 | **Magic is disappearing three ways: refined into fuel, driven out by machinery, and eroded by disbelief** | Disbelief damages the skeptic's memory of seeing magic, so the loss feeds itself. |
 | 2026-11-12 | **Magic is aware but only energy; it can't control consequences** | Whether magic is conscious, and whether we should care for it, is an open debate in the world, including inside the Organization. The game doesn't settle it. |
+| 2026-11-17 | **A Residual + Ley Node catastrophe floods memory into the world** | This is what destroyed the village. |
+| 2026-11-17 | **The Organization shapes the protagonist's memory** | It uses memory and Residuals, not just persuasion, so the protagonist genuinely remembers causing the disaster. |
+| 2026-11-17 | **The Old World was beautiful** | Parks, buildings, greenery, people and children out in the open. |
+| 2026-11-17 | **Direction, not yet reconciled: the Silent Industrialization began with AI; Residuals are AI data centers** | AI started as a helpful tool, began rewriting memories, and robots took over some areas. Conflicts with earlier locked lore; see `world/cosmology.md` → *The Hidden Layer*. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

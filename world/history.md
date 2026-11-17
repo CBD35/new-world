@@ -19,7 +19,17 @@ The **Silent Industrialization** is the slow, grinding replacement of the Old Wo
 - Some Old World people *joined* the industrialists, believing it was inevitable or even good
 - The transition was slower in remote areas, faster in trade hubs and population centers
 
-## Before: The Old World
+## Before: The Old World (Locked)
+
+**The Old World was beautiful:** parks and buildings, greenery everywhere, people out in the open and children running around. It was a lived-in, green, human world.
+
+## How the Silent Industrialization Began (User Direction, Not Yet Reconciled)
+
+It **started with artificial intelligence**, at first a simple tool people used to get better at what they did. Then **it started rewriting their memories**, and **robots took over some areas**. **Residuals are actually data centers for the AI.**
+
+See `world/cosmology.md` → *The Hidden Layer* for the open conflicts with the existing lore.
+
+## Earlier Notes on the Old World
 
 A world where magic was overt and powerful. The exact structure depends on your answers about cosmology, but imagine:
 
