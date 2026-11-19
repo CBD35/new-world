@@ -66,15 +66,18 @@ Beneath the steam world lies a buried truth: **an age of artificial intelligence
 - **The awareness debate** ("Is magic conscious, and should we care for it?") now has a hidden second layer: part of what feels aware may be the AI.
 - **Memory rewriting** has a source. The AI rewrote memories in its own age, which helps explain why disbelief erodes memory now and why the world forgot its past.
 - **The central image**, an airplane hanging in the canopy, fits: a relic of a more advanced age that fell.
-- **The Organization** knows some of the truth about the AI, and **the AI is what it's really after.**
+- **The Organization** knows some of the truth about the AI, and **the AI is what it's really after.** It wants to **wake the AI and control it**, most likely to **control memories**.
+
+### Locked details
+
+- **The beautiful Old World spans both** the time before the AI and the AI's early, helpful phase. People and the early AI lived well together for a while.
+- **The AI age failed on its own.** Nobody brought it down. Since the Organization wants to wake it, it is presumably dormant rather than destroyed.
 
 ### Open Questions
 
-- Was the beautiful Old World *before* the AI, or during its early, helpful phase?
-- Why did the AI age collapse? Did it fail on its own, was it brought down, or did it go dormant?
+- What does a failed-but-wakeable AI look like? Fully dormant, or still faintly running inside the Residuals?
 - Are any robots still around, hidden or dormant?
-- Is the AI still active in any sense, or only its stored data and fragments?
-- Does "Silent Industrialization" name the AI age, the steam era that followed, or the whole arc?
+- Does "Silent Industrialization" name the AI age, the steam era that followed, or the whole arc? (**Parked**: the user doesn't know yet.)
 - Do the Old World loyalists or Traditionalists have any idea that what they revere is partly AI?
 - What part of the truth does the Organization know, and what does it want the AI *for*?
 

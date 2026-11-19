@@ -95,6 +95,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-17 | **The AI age came before the steam era and collapsed; its remnants are hidden beneath steam society** | The AI began as a helpful tool, started rewriting memories, and robots took over some areas. The central image of the fallen airplane fits a fallen advanced age. |
 | 2026-11-17 | **Magic came first; the AI hijacked it (A + B)** | The AI built its data centers inside Residuals. What people now call "magic" is a tangle of the world's memory-magic and the AI's remnants, and nobody can tell them apart. |
 | 2026-11-17 | **The Organization knows some of the truth about the AI, and the AI is what it's really after** | Its interest in the disaster serves that goal. |
+| 2026-11-19 | **The beautiful Old World spans the time before the AI and the AI's early, helpful phase** | People and the early AI lived well together for a while. |
+| 2026-11-19 | **The AI age failed on its own** | Nobody brought it down. It's dormant, not destroyed. |
+| 2026-11-19 | **The Organization wants to wake the AI and control it, most likely to control memories** | Ties its goal to the memory-shaping it already does to the protagonist. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

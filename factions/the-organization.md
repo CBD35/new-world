@@ -14,7 +14,7 @@ The protagonist had been experimenting with mixing Old World and New World mater
 
 **It kills to protect the lie.** The childhood companion survived the disaster but was dying. They began to suspect something was off and were killed before they could reveal the truth.
 
-**What it's really after is the AI.** The Organization knows *some* of the truth about the buried AI age, and the AI is its real goal. Its interest in the disaster (what caused it and how to exploit it) serves that goal. It sees the protagonist as a scapegoat and an asset, not someone to help.
+**What it's really after is the AI.** The Organization knows *some* of the truth about the buried AI age, and the AI is its real goal. Its interest in the disaster (what caused it and how to exploit it) serves that goal. **It wants to wake the dormant AI and control it, most likely to control memories.** It sees the protagonist as a scapegoat and an asset, not someone to help.
 
 ## Its Hold on the Protagonist
 
@@ -29,7 +29,7 @@ The Organization "confirms" the protagonist's guilt while presenting itself as t
 
 ## Open Questions
 
-- Which part of the truth about the AI does it know, and what does it want the AI for?
+- Which part of the truth about the AI does it know?
 
 - How did the Organization dupe the childhood companion?
 - Why this village? What made it the target?

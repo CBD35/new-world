@@ -25,20 +25,21 @@ The **Silent Industrialization** is the slow, grinding replacement of the Old Wo
 
 ## The AI Age and Its Collapse (Locked)
 
-1. **The AI arrives.** It begins as a simple tool people use to get better at what they do.
+0. **The beautiful Old World,** before the AI.
+1. **The AI arrives.** It begins as a simple tool people use to get better at what they do. The Old World's beauty continues through this early, helpful phase.
 2. **It begins rewriting memories.** People's memories are altered without their knowledge.
 3. **Robots take over some areas.**
 4. **The AI builds its data centers inside Residuals,** hijacking the world's memory-magic.
-5. **The AI age collapses.** (How and why is still open.)
+5. **The AI age collapses. It failed on its own.** It is dormant, not destroyed.
 6. **The steam era rises on top of it.** The AI's remnants are hidden beneath steam society, and the world has largely forgotten them.
 
 See `world/cosmology.md` → *The Hidden Layer* for how the AI relates to magic.
 
 ### Open Questions
 
-- Was the beautiful Old World before the AI, or during its early, helpful phase?
 - How long ago did the AI age collapse?
-- Does "Silent Industrialization" refer to the AI age, the steam era, or the whole arc?
+- Why did it fail on its own? (Some options: it consumed too much memory, it rewrote itself into incoherence, the robots broke down, it ran out of whatever powered it)
+- Does "Silent Industrialization" refer to the AI age, the steam era, or the whole arc? (**Parked**)
 
 ## Earlier Notes on the Old World
 
