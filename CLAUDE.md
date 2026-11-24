@@ -131,6 +131,8 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-24 | **City tiers confirmed** | Tier 1: home hub, neutral trade city, holy sacred city, refinery city. Tier 2: seven cities. Tier 3: farming and port cities. |
 | 2026-11-24 | **Godot reconfirmed after considering RPG Maker** | RPG Maker lacks built-in isometric maps and grid tactics. Godot's text-based scripts and scenes also let Claude write code directly in this repo. |
 | 2026-11-24 | **The protagonist visits all 13 cities** | Supersedes "mentioned only" for the farming and port cities, which move to Tier 2. Tier 1 stays at four cities. |
+| 2026-11-24 | **At least 2 of the 4 cities in each group are fully playable** | Six Tier 1 cities: home hub and holy city (city-states), trade and refinery cities (company), and two league cities still to choose. |
+| 2026-11-24 | **The hidden Old World city is optional to find and very rewarding** | |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

@@ -16,7 +16,10 @@ A city can be promoted to a higher tier later if the story needs it.
 
 ## Tiers (Locked)
 
-**Tier 1: fully playable (4)**
+**Rule: in each group, at least 2 of the 4 cities are fully playable.** That makes 6 Tier 1 cities: 2 city-states, 2 company cities, and 2 league cities. Which two league cities are Tier 1 is still open.
+
+
+**Tier 1: fully playable (6; 2 league cities still to choose)**
 - **The protagonist's home hub city**: where the game starts, including the flooded village
 - **The neutral trade city**: the protagonist's first new home and base
 - **The holy sacred city**: the would-be dominant power, with its archive and scholars
@@ -29,11 +32,11 @@ A city can be promoted to a higher tier later if the story needs it.
 - The wild-land city
 - The collapsed city
 - The garrison city
-- The hidden Old World city (possibly a late-game destination)
+- The hidden Old World city: **optional to find**, and very rewarding for the protagonist
 - The farming city
 - The port city
 
 ## How Tiers Help the Build
 
-- Four fully built cities is a realistic target. Thirteen is not.
+- Six fully built cities is a lot for a small team, but far more realistic than thirteen. If the build gets heavy, a Tier 1 city can drop to Tier 2.
 - Tier 2 cities can each be a single map, which reuses tiles and systems. Visiting all nine this way keeps the whole continent in the game without building it all at full depth.
