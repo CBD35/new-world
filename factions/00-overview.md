@@ -12,12 +12,25 @@ This directory maps the organized forces in *The Residuals*: who they are, what 
 | A league or federation with a shared council | 4 | A shared political body; a natural source for continent-wide forces like the Inquisition |
 | Run by industrial companies or guilds stronger than any government | 4 | Fits the "indifferent and grinding" New World |
 
-**One of the 12 wants to dominate the others but doesn't have control yet.** Which group it belongs to is open.
+**One of the 12 wants to dominate the others but doesn't have control yet. It's a city-state.** Which one is open.
+
+#### Known Cities by Structure (Locked)
+
+| City | Structure |
+|------|-----------|
+| The protagonist's home hub city | City-state |
+| The wild-land city | City-state |
+| The collapsed city | City-state |
+| The steam megacity | League |
+| The neutral trade city (secretly controlled) | Company |
+| The stacked city | Company |
+
+**Still unassigned:** 1 city-state, 3 league cities, 2 company cities.
 
 #### Open Questions
 
-- Which city is the would-be dominant power, and which group is it in?
-- Which group do the known cities fall into: the protagonist's home hub city, the neutral trade city, the steam megacity, the wild-land city, the stacked city, the collapsed city?
+- Which city-state is the would-be dominant power?
+- What kinds of cities fill the remaining six slots?
 - Does the league include all four of its cities willingly?
 
 ### The New World Powers

@@ -116,6 +116,7 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-24 | **The Organization is spread across both sides, with agents everywhere** | Belongs to neither the New World nor the Old World. |
 | 2026-11-24 | **Someone knows more about the AI than the Organization does** | Identity open. |
 | 2026-11-24 | **Power across the 12 cities: 4 independent city-states, 4 in a league, 4 run by companies or guilds** | One of the 12 wants to dominate the rest but doesn't have control yet. Avoids an evil empire while keeping a rising threat. |
+| 2026-11-24 | **Known cities assigned to power structures; the would-be dominant city is a city-state** | City-states: home hub, wild-land, collapsed. League: steam megacity. Company: neutral trade city, stacked city. Six slots remain. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
