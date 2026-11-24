@@ -21,16 +21,25 @@ This directory maps the organized forces in *The Residuals*: who they are, what 
 | The protagonist's home hub city | City-state |
 | The wild-land city | City-state |
 | The collapsed city | City-state |
+| The holy sacred city, which also holds an archive and scholars | City-state |
 | The steam megacity | League |
+| The farming city | League |
+| The garrison city | League |
+| The port city | League |
 | The neutral trade city (secretly controlled) | Company |
 | The stacked city | Company |
+| The refinery city | Company |
+| The logging city | Company |
 
-**Still unassigned:** 1 city-state, 3 league cities, 2 company cities.
+Salvage, excavation, and factory work can exist *inside* these cities rather than needing cities of their own.
+
+**A hidden 13th city:** an **Old World city that survived**, isolated and hard to find. People only hear rumors of it, but it actually exists.
+
+More cities can be added later if needed.
 
 #### Open Questions
 
-- Which city-state is the would-be dominant power?
-- What kinds of cities fill the remaining six slots?
+- Which city is the would-be dominant city-state? (See the session note: all four city-state slots are now filled.)
 - Does the league include all four of its cities willingly?
 
 ### The New World Powers
