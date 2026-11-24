@@ -16,22 +16,22 @@ A city can be promoted to a higher tier later if the story needs it.
 
 ## Tiers (Locked)
 
-**Rule: in each group, at least 2 of the 4 cities are fully playable.** That makes 6 Tier 1 cities: 2 city-states, 2 company cities, and 2 league cities. Which two league cities are Tier 1 is still open.
+**Rule: in each group, at least 2 of the 4 cities are fully playable.** That makes 6 Tier 1 cities: 2 city-states, 2 company cities, and 2 league cities.
 
 
-**Tier 1: fully playable (6; 2 league cities still to choose)**
+**Tier 1: fully playable (6)**
 - **The protagonist's home hub city**: where the game starts, including the flooded village
 - **The neutral trade city**: the protagonist's first new home and base
 - **The holy sacred city**: the would-be dominant power, with its archive and scholars
 - **The refinery city**: where Residuals are refined into fuel, which is the game's central theme made physical
+- **The steam megacity**: the league's anchor
+- **The garrison city**: the league's military, and a natural home for the Iron-Clad Inquisition
 
-**Tier 2: visited briefly (9)**
-- The steam megacity
+**Tier 2: visited briefly (7)**
 - The stacked city
 - The logging city
 - The wild-land city
 - The collapsed city
-- The garrison city
 - The hidden Old World city: **optional to find**, and very rewarding for the protagonist
 - The farming city
 - The port city
