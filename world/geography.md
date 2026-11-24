@@ -8,11 +8,20 @@ This image defines the geography: a world where nature and machine are locked in
 
 ## Map Scale
 
-**A continent with several cities (locked).** The protagonist's home hub city is one of them.
+**A continent with 12 cities (locked).** The protagonist's home hub city is one of them.
+
+### City Types (Starting Mix, Not Final)
+
+The 12 will be a mix of these kinds, and more types may emerge:
+
+- A steam megacity, the New World's stronghold
+- A city that survives inside wild land, still close to the Old World
+- A stacked city with deep lower levels reaching back through the AI age
+- A collapsed, mixed-era city
+- **A neutral trade city between the sides: the protagonist's new home, at first**
 
 ### Open Questions
 
-- How many cities, roughly?
 - What's the traversal scale? Can you walk from one location to another in minutes, or does it take in-game days?
 - Are locations separated by wilderness, industrial corridors, or both?
 
@@ -34,6 +43,12 @@ The three eras (the beautiful Old World, the AI age, and the steam era) show up 
 - **Stacked regions:** In some regions the eras are literally layered. Going **down** means going back in time (steam city on top, AI-age ruins below, Old World beneath that), and some places also go **up** a level.
 - **Mixed regions:** In some regions things **collapsed**, and the eras are broken up and tangled together, like the airplane in the canopy. Each mixed region has a *reason* it collapsed.
 
+### Why Regions Collapsed (Locked)
+
+A mix of causes, led by **the big three: natural disasters, wars, and memory floods.** The village was not the first memory flood.
+
+**Possibly one major city collapsed because of the AI age's failure.** (Not confirmed.)
+
 ## Where the AI's Remnants Are (Locked)
 
 Residuals, and therefore the AI's data centers, are **concentrated at Ley Nodes and in wild places.** A **few lie under cities**, in the regions where the layers are stacked.
@@ -44,7 +59,9 @@ The protagonist's village is now **a place changed by the memory flood.** It isn
 
 ### Open Questions
 
-- What does the change look like? (For example: the past overlaid on the present, the village frozen at one moment, the land showing memories that aren't its own, people's memories lingering in the streets)
+**What it's like (locked):** **Other people's memories show through**, not the villagers' own. Sometimes **the past is also laid over the present.** The memories are **usually unpleasant.**
+
+- Whose memories are they? Strangers', people from other eras, the AI's stored memories?
 - Is it dangerous to enter? Does anyone guard it?
 - Does the protagonist return there during the story?
 
@@ -81,7 +98,7 @@ Each region will have:
 
 ## The Hub City (TBD)
 
-The Residual Recovery Unit's base of operations. **This is not the protagonist's home hub city**, which they have to leave. Questions to answer:
+Where the protagonist and companions operate from. **At first this is the neutral trade city**, which becomes the protagonist's new home (possibly not permanently). It's not the protagonist's home hub city, which they have to leave. Questions to answer:
 
 - **What's its name?**
 - **Who runs it?** City Council? Shadow government contact? Independent faction?

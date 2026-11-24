@@ -104,6 +104,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-24 | **AI remnants are concentrated at Ley Nodes and wild places, with a few under stacked cities** | Follows from Residuals being AI data centers. |
 | 2026-11-24 | **The village is now a place changed by the memory flood** | Not an ordinary ruin. |
 | 2026-11-24 | **The protagonist must leave the home hub city** | It isn't the Unit's base; the journey goes to other cities. |
+| 2026-11-24 | **12 cities, a mix of types** | Steam megacity, wild-land city, stacked city, collapsed mixed city, neutral trade city, and others to come. |
+| 2026-11-24 | **The neutral trade city is the protagonist's new home, at first** | Their base after leaving the home hub city. |
+| 2026-11-24 | **Regions collapsed from a mix of causes, led by natural disasters, wars, and memory floods** | The village wasn't the first memory flood. Possibly one major city fell because of the AI age's failure. |
+| 2026-11-24 | **In the flooded village, other people's memories show through, sometimes with the past laid over the present; usually unpleasant** | |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
