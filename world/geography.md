@@ -8,9 +8,11 @@ This image defines the geography: a world where nature and machine are locked in
 
 ## Map Scale
 
-TBD — to be defined by you:
+**A continent with several cities (locked).** The protagonist's home hub city is one of them.
 
-- Is the game map a single region with multiple sub-locations? Or a continent with many regions?
+### Open Questions
+
+- How many cities, roughly?
 - What's the traversal scale? Can you walk from one location to another in minutes, or does it take in-game days?
 - Are locations separated by wilderness, industrial corridors, or both?
 
@@ -23,6 +25,28 @@ Based on the tone you've defined:
 2. **Decay and reclamation:** Wherever machines have stopped functioning, nature moves in. Vines choke smokestacks. Roots break concrete. But where machines are *active*, nature is pushed back, sometimes violently.
 
 3. **The "Subtle" landscape:** Ley Nodes aren't marked on any map. Sacred sites look abandoned or ordinary until you understand what they are. The Old World's presence is *felt*, not seen—a shimmer in the air near an ancient stone, a strange silence in a grove, an eerie bird song.
+
+## The Layered Landscape (Locked)
+
+The three eras (the beautiful Old World, the AI age, and the steam era) show up differently from region to region. It's a **cascading** effect:
+
+- **Single-era regions:** Some regions are fully one era.
+- **Stacked regions:** In some regions the eras are literally layered. Going **down** means going back in time (steam city on top, AI-age ruins below, Old World beneath that), and some places also go **up** a level.
+- **Mixed regions:** In some regions things **collapsed**, and the eras are broken up and tangled together, like the airplane in the canopy. Each mixed region has a *reason* it collapsed.
+
+## Where the AI's Remnants Are (Locked)
+
+Residuals, and therefore the AI's data centers, are **concentrated at Ley Nodes and in wild places.** A **few lie under cities**, in the regions where the layers are stacked.
+
+## The Disaster Site (Locked)
+
+The protagonist's village is now **a place changed by the memory flood.** It isn't an ordinary ruin. The flooded memory has altered the place itself.
+
+### Open Questions
+
+- What does the change look like? (For example: the past overlaid on the present, the village frozen at one moment, the land showing memories that aren't its own, people's memories lingering in the streets)
+- Is it dangerous to enter? Does anyone guard it?
+- Does the protagonist return there during the story?
 
 ## The Protagonist's Home Region (Locked)
 
@@ -37,7 +61,7 @@ Real-world model: a metro region where the main city's name covers its satellite
 
 ### Open Questions
 
-- Is this hub city the same one the Residual Recovery Unit later operates from, or does the protagonist have to leave it?
+- **The protagonist has to leave the home hub city** to find other cities (locked). It isn't the Unit's base of operations.
 - What does the hub city think of the disaster? Was it a tragedy, a scandal, or something it would rather forget?
 - How is the village connected to the hub city: rail, road, industry, or shared Ley Node?
 
@@ -57,7 +81,7 @@ Each region will have:
 
 ## The Hub City (TBD)
 
-The Residual Recovery Unit's base of operations. Questions to answer:
+The Residual Recovery Unit's base of operations. **This is not the protagonist's home hub city**, which they have to leave. Questions to answer:
 
 - **What's its name?**
 - **Who runs it?** City Council? Shadow government contact? Independent faction?

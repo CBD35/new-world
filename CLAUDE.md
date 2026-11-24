@@ -99,6 +99,11 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-19 | **The AI age failed on its own** | Nobody brought it down. It's dormant, not destroyed. |
 | 2026-11-19 | **The Organization wants to wake the AI and control it, most likely to control memories** | Ties its goal to the memory-shaping it already does to the protagonist. |
 | 2026-11-24 | **The protagonist's village is a little-known suburb of a major hub city** | Like Sector 7 under Midgar. Everyone knows the hub city's name; few know its satellite towns. Resolves the earlier "home city vs. home village" wording. |
+| 2026-11-24 | **The world is a continent with several cities** | Supports the journey to find other cities and maybe a new home. |
+| 2026-11-24 | **The eras cascade across the landscape** | Some regions are a single era, some are literally stacked (down = back in time, with some up-levels too), and some collapsed into a mix of eras. |
+| 2026-11-24 | **AI remnants are concentrated at Ley Nodes and wild places, with a few under stacked cities** | Follows from Residuals being AI data centers. |
+| 2026-11-24 | **The village is now a place changed by the memory flood** | Not an ordinary ruin. |
+| 2026-11-24 | **The protagonist must leave the home hub city** | It isn't the Unit's base; the journey goes to other cities. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
