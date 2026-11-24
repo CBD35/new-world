@@ -1,0 +1,14 @@
+id,city,structure,tier,notes
+1,Protagonist's home hub city,City-state,1 (proposed),Start of the game. The flooded village is one of its suburbs.
+2,Neutral trade city,Company,1 (proposed),The protagonist's new home at first. Secretly controlled by someone.
+3,Holy sacred city,City-state,1 (proposed),Holds an archive and scholars. Wants to dominate the other cities but doesn't have control yet.
+4,Refinery city,Company,1 (proposed),Where Residuals are refined into fuel. Central to the theme of burning the past.
+5,Steam megacity,League,2 (proposed),Anchors the league. Can't feed or fuel itself.
+6,Stacked city,Company,2 (proposed),Eras layered vertically. A few AI remnants lie beneath it.
+7,Logging city,Company,2 (proposed),Pushes into wild land.
+8,Wild-land city,City-state,2 (proposed),Survives inside wild land. Close to the Old World.
+9,Collapsed city,City-state,2 (proposed),Eras broken up and mixed together.
+10,Garrison city,League,2 (proposed),The league's military. Natural home for the Iron-Clad Inquisition.
+11,Hidden Old World city,City-state (presumed),2 (proposed),Isolated and hard to find. Known only by rumor. It actually exists.
+12,Farming city,League,3 (proposed),Feeds the industrial cities.
+13,Port city,League,3 (proposed),Connects the league to the rest of the continent.

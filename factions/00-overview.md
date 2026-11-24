@@ -21,7 +21,7 @@ This directory maps the organized forces in *The Residuals*: who they are, what 
 | The protagonist's home hub city | City-state |
 | The wild-land city | City-state |
 | The collapsed city | City-state |
-| The holy sacred city, which also holds an archive and scholars | City-state |
+| The holy sacred city, which also holds an archive and scholars. **Wants to dominate the other cities.** | City-state |
 | The steam megacity | League |
 | The farming city | League |
 | The garrison city | League |
@@ -39,7 +39,7 @@ More cities can be added later if needed.
 
 #### Open Questions
 
-- Which city is the would-be dominant city-state? (See the session note: all four city-state slots are now filled.)
+- **The would-be dominant city-state is the holy sacred city (locked).** What does a sacred city with an archive and scholars want with control of the continent?
 - Does the league include all four of its cities willingly?
 
 ### The New World Powers
