@@ -111,6 +111,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-24 | **Keep "Residual Recovery Unit" as the team's name for now** | Provisional; may change later. |
 | 2026-11-24 | **The memories in a flood come from the AI** | The flooded village shows a mix of people's memories the AI had stored. The village may host a detective-style quest. |
 | 2026-11-24 | **Earlier memory floods were natural, but caused by the AI somehow; the Organization doesn't know** | The Organization thinks it discovered how to trigger a flood; it doesn't know the AI has been behind them all along. |
+| 2026-11-24 | **The Old World is scattered communities with no central leadership, possibly seeking it** | Who might become that leader is open. |
+| 2026-11-24 | **The neutral trade city is secretly controlled by someone** | Neutral on the surface; the controller is open. |
+| 2026-11-24 | **The Organization is spread across both sides, with agents everywhere** | Belongs to neither the New World nor the Old World. |
+| 2026-11-24 | **Someone knows more about the AI than the Organization does** | Identity open. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

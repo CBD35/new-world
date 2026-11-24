@@ -16,6 +16,10 @@ The protagonist had been experimenting with mixing Old World and New World mater
 
 **What it's really after is the AI.** The Organization knows *some* of the truth about the buried AI age, and the AI is its real goal. Its interest in the disaster (what caused it and how to exploit it) serves that goal. **It wants to wake the dormant AI and control it, most likely to control memories.** It sees the protagonist as a scapegoat and an asset, not someone to help.
 
+## Where It Sits
+
+**Spread across both sides, with agents everywhere.** It belongs to neither the New World nor the Old World.
+
 ## Its Hold on the Protagonist
 
 **It shapes the protagonist's memory.** The Organization doesn't rely only on persuasion. It uses how memory and Residuals work to shape what the protagonist remembers, so the protagonist genuinely recalls causing the disaster.
@@ -34,6 +38,5 @@ The Organization "confirms" the protagonist's guilt while presenting itself as t
 - How did the Organization dupe the childhood companion?
 - Why this village? What made it the target?
 - What does the Organization want to do with what it learned from the disaster?
-- Where does it sit politically: New World, Old World, or neither?
 - Is it one of the "shadow governments" that hires Residual Recovery Units, or something else?
 - How does the protagonist first get connected to it? Through the Survivor, or separately?
