@@ -41,7 +41,11 @@ When a Residual and a Ley Node come together, the result can be catastrophic. Th
 
 Now that Residuals are memory and Ley Nodes are thresholds to memory, the danger has a natural shape: a fragment of memory and identity meeting an open door to more of it.
 
-**What happens (locked): memory floods into the world.** When the conditions are met, stored memory pours through the threshold and overwhelms the present. This is what destroyed the protagonist's village.
+**What happens (locked): memory floods into the world.** The memories that pour out come from the AI's stored memory.
+
+**Earlier floods (locked):** memory floods have happened naturally before, but the AI caused them somehow. The Organization doesn't know this.
+
+ When the conditions are met, stored memory pours through the threshold and overwhelms the present. This is what destroyed the protagonist's village.
 
 ### Open Questions
 

@@ -47,6 +47,8 @@ The three eras (the beautiful Old World, the AI age, and the steam era) show up 
 
 A mix of causes, led by **the big three: natural disasters, wars, and memory floods.** The village was not the first memory flood.
 
+**Earlier memory floods were natural, but caused by the AI somehow.** The Organization doesn't know this. It believes it learned how to trigger something; it doesn't know the AI has been behind floods all along.
+
 **Possibly one major city collapsed because of the AI age's failure.** (Not confirmed.)
 
 ## Where the AI's Remnants Are (Locked)
@@ -61,7 +63,8 @@ The protagonist's village is now **a place changed by the memory flood.** It isn
 
 **What it's like (locked):** **Other people's memories show through**, not the villagers' own. Sometimes **the past is also laid over the present.** The memories are **usually unpleasant.**
 
-- Whose memories are they? Strangers', people from other eras, the AI's stored memories?
+- **Whose memories (locked):** a mix of people's memories, **all coming from the AI somehow.** The flood released memories the AI had stored.
+- **Possible quest use:** the village could host a quest with detective elements, piecing together what the memories show.
 - Is it dangerous to enter? Does anyone guard it?
 - Does the protagonist return there during the story?
 

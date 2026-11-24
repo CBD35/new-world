@@ -108,6 +108,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-24 | **The neutral trade city is the protagonist's new home, at first** | Their base after leaving the home hub city. |
 | 2026-11-24 | **Regions collapsed from a mix of causes, led by natural disasters, wars, and memory floods** | The village wasn't the first memory flood. Possibly one major city fell because of the AI age's failure. |
 | 2026-11-24 | **In the flooded village, other people's memories show through, sometimes with the past laid over the present; usually unpleasant** | |
+| 2026-11-24 | **Keep "Residual Recovery Unit" as the team's name for now** | Provisional; may change later. |
+| 2026-11-24 | **The memories in a flood come from the AI** | The flooded village shows a mix of people's memories the AI had stored. The village may host a detective-style quest. |
+| 2026-11-24 | **Earlier memory floods were natural, but caused by the AI somehow; the Organization doesn't know** | The Organization thinks it discovered how to trigger a flood; it doesn't know the AI has been behind them all along. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
