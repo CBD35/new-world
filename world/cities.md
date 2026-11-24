@@ -14,9 +14,7 @@ The structured list is in `cities.csv` so it can feed into the game engine later
 
 A city can be promoted to a higher tier later if the story needs it.
 
-## Proposed Tiers (Not Yet Confirmed)
-
-These are a first draft. Change any of them.
+## Tiers (Locked)
 
 **Tier 1: fully playable (4)**
 - **The protagonist's home hub city**: where the game starts, including the flooded village
