@@ -98,6 +98,7 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-11-19 | **The beautiful Old World spans the time before the AI and the AI's early, helpful phase** | People and the early AI lived well together for a while. |
 | 2026-11-19 | **The AI age failed on its own** | Nobody brought it down. It's dormant, not destroyed. |
 | 2026-11-19 | **The Organization wants to wake the AI and control it, most likely to control memories** | Ties its goal to the memory-shaping it already does to the protagonist. |
+| 2026-11-24 | **The protagonist's village is a little-known suburb of a major hub city** | Like Sector 7 under Midgar. Everyone knows the hub city's name; few know its satellite towns. Resolves the earlier "home city vs. home village" wording. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

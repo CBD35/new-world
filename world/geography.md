@@ -24,6 +24,23 @@ Based on the tone you've defined:
 
 3. **The "Subtle" landscape:** Ley Nodes aren't marked on any map. Sacred sites look abandoned or ordinary until you understand what they are. The Old World's presence is *felt*, not seen—a shimmer in the air near an ancient stone, a strange silence in a grove, an eerie bird song.
 
+## The Protagonist's Home Region (Locked)
+
+The protagonist's home village is **a suburb of a major hub city**, like Sector 7 under Midgar in *Final Fantasy VII*.
+
+- **The hub city is the name everyone knows.** Outsiders refer to the whole area by the hub city's name.
+- **The surrounding towns and villages are their own communities,** with their own identities, but people outside the region rarely know their names.
+- **The protagonist's village is one of these satellites.** To the wider world, the disaster happened "near [the hub city]," not in a place with its own name.
+- The protagonist lost their legitimacy in the hub city's region, not just in the village.
+
+Real-world model: a metro region where the main city's name covers its satellite towns.
+
+### Open Questions
+
+- Is this hub city the same one the Residual Recovery Unit later operates from, or does the protagonist have to leave it?
+- What does the hub city think of the disaster? Was it a tragedy, a scandal, or something it would rather forget?
+- How is the village connected to the hub city: rail, road, industry, or shared Ley Node?
+
 ## Regional Framework (TBD)
 
 Each region will have:

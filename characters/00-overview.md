@@ -32,6 +32,7 @@ All are strangers to the protagonist, and they work together because every one o
 - Uncovering what really happened runs through the whole story. The 4th companion helps reveal it.
 - **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
+- **Home:** Their village was a little-known suburb of a major hub city (see `/world/geography.md`).
 - **Lost legitimacy:** They can no longer be accepted in their home. Part of their journey is finding other cities and maybe a new home.
 - **Belief at the start:** They trust an organization they think exists to help the village recover (see `/factions/the-organization.md`).
 
