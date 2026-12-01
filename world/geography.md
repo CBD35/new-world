@@ -8,11 +8,11 @@ This image defines the geography: a world where nature and machine are locked in
 
 ## Map Scale
 
-**A continent with 12 cities (locked).** The protagonist's home hub city is one of them.
+**A continent with 13 cities (locked):** 12 known cities plus a hidden Old World city. The full list and tiers are in `cities.md`.
 
-### City Types (Starting Mix, Not Final)
+### City Types (Original Starting Mix)
 
-The 12 will be a mix of these kinds, and more types may emerge:
+The first five types identified:
 
 - A steam megacity, the New World's stronghold
 - A city that survives inside wild land, still close to the Old World

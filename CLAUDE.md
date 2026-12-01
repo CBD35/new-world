@@ -8,6 +8,12 @@ You play a protagonist who gathers a **Residual Recovery Unit** of four outcast 
 
 **Design Heritage (openly acknowledged):** Dark Sun's high-lethality tactical combat; Arcanum's magic-vs-technology ideological friction; your own Shattered Lands (AD&D 2e, resource-based systems, grid combat via Godot). This is intentional creative scaffolding, not constraint.
 
+## Start Here
+
+**Read `CANON.md` first.** It lists only what is currently true, by topic, with open questions and unresolved conflicts. The decision log below is the history of how things changed.
+
+Whenever a decision is made, **update `CANON.md` in the same commit.** Before recording a new decision, check it against `CANON.md` and point out any conflict to the user.
+
 ## Your Role
 
 You are a collaborative world-building and game design partner. You help develop the world's lore, geography, factions, characters, mechanics, and narrative — but the human leads all creative decisions. Your job is to:
@@ -137,6 +143,7 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-01 | **The game opens with a playable prologue before the disaster** | Shows what's lost. The prologue and the flooded village can share one map. |
 | 2026-12-01 | **The protagonist witnesses the childhood companion's death, probably through a memory overlap** | Hides the murder inside the memory-flood phenomenon. |
 | 2026-12-01 | **The 1st companion met the childhood companion on a college archaeology expedition to mountain ruins** | The New World rejects them for using ancient tools and refusing technology. |
+| 2026-12-01 | **`CANON.md` created as the single source of current truth** | The user was losing track of decisions across sessions; the decision log is chronological and includes reversed decisions. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
