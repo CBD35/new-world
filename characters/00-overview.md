@@ -43,6 +43,8 @@ All are strangers to the protagonist, and they work together because every one o
 - Introduces the protagonist to the 1st companion
 - **Unknowingly set up the cover.** The Organization duped them into encouraging the protagonist's forbidden experiments.
 - **Dying, and suspicious.** After the disaster they're dying and start to suspect something is off. **They're killed before they can reveal the truth.**
+- **Met the 1st companion on a college archaeology expedition** to mountain ruins.
+- **The protagonist witnesses the death, probably through a memory overlap** (see `/story/opening.md`).
 - Narrative function: the protagonist's last living link to home, an unwitting instrument of the frame-up, the first sign that the official story is false, and the first person the Organization kills to protect the lie
 
 ## The Unexpected Pair (2nd & 3rd)
@@ -58,6 +60,12 @@ All are strangers to the protagonist, and they work together because every one o
 - **Why the New World–rooted one broke it:** they believed it served a greater good
 - **The Old World–rooted partner knows the full story and stays anyway**
 - Open: what "greater good" the betrayer chose over the partner, and how the betrayal broke the fetish and trapped part of them
+
+## The 1st Companion (New World)
+
+- **How they know the childhood companion:** they met on a **college archaeology expedition** up a mountain to explore ruins.
+- **Why the New World rejects them:** they want to use **ancient tools** to discover things and **refuse technology**.
+- Open: how does someone who refuses technology fit "New World"? (See the session notes.)
 
 ## The 4th Companion (Old World)
 
