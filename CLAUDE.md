@@ -12,6 +12,8 @@ You play a protagonist who gathers a **Residual Recovery Unit** of four outcast 
 
 **Read `CANON.md` first.** It lists only what is currently true, by topic, with open questions and unresolved conflicts. The decision log below is the history of how things changed.
 
+There is also a **visual version** of the canon: https://claude.ai/artifact/2bFWJuK5qRouBbcUU7174V. When `CANON.md` changes, republish that artifact to the same URL (read it first with the Artifact tool if its source isn't in this session).
+
 Whenever a decision is made, **update `CANON.md` in the same commit.** Before recording a new decision, check it against `CANON.md` and point out any conflict to the user.
 
 ## Your Role
