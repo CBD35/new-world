@@ -77,6 +77,8 @@ Beneath the steam world lies a buried truth: **an age of artificial intelligence
 - **The beautiful Old World spans both** the time before the AI and the AI's early, helpful phase. People and the early AI lived well together for a while.
 - **The AI age failed on its own.** Nobody brought it down. Since the Organization wants to wake it, it is presumably dormant rather than destroyed.
 
+- **The AI is still recording what happens now, but it isn't aware that it's recording.** Recording continues automatically even while the AI is dormant.
+
 ### Open Questions
 
 - What does a failed-but-wakeable AI look like? Fully dormant, or still faintly running inside the Residuals?

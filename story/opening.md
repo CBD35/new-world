@@ -6,7 +6,7 @@ The opening is the **first playable slice**: the smallest piece of the game wort
 
 1. **A playable prologue before the disaster.** The player sees the village as it was, with the protagonist and their childhood companion, while the protagonist experiments with mixing Old World and New World materials.
 2. **The disaster.** The Organization triggers a memory flood. The village is changed by it.
-3. **After the disaster:** the protagonist believes they caused it, the Organization steps in, the dying childhood companion grows suspicious and introduces the first companion, and then is killed.
+3. **Months pass.** After the disaster, the protagonist believes they caused it, the Organization steps in, the dying childhood companion grows suspicious and introduces the first companion, and then is killed.
 4. **The protagonist leaves the home hub city.**
 
 ### Build note
@@ -21,8 +21,8 @@ The prologue and the flooded village are the **same place at two moments**. One 
 
 - Where does the overlap happen: in the flooded village, or somewhere else?
 - Does the protagonist understand what they're seeing at first, or only later?
-- Flood memories come from the AI. If the murder appears as one, does that mean the AI is still recording what happens now?
+- **The AI is still recording (locked)**, but it **isn't aware that it's recording.** That's how the murder can show through as a memory.
 
-## Open Questions
+## Time Between the Disaster and the Rest of the Opening (Locked)
 
-- How much time passes between the disaster and the rest of the opening? (Days, months, or years; see the session notes.)
+**Months.** The blame has settled into a reputation, the Organization has had time to shape the protagonist's memory and earn their trust, and the childhood companion declines slowly enough for their suspicion to grow. The game needs a short way to bridge the gap, such as a time jump with a few scenes.

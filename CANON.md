@@ -47,7 +47,7 @@ Details for each topic live in the linked files.
 - ✅ It began as a helpful tool, then **rewrote people's memories**, and **robots took over some areas**
 - ✅ **Magic came first; the AI hijacked it**, building its **data centers inside Residuals**. Today's "magic" is a tangle of both, and nobody can tell them apart.
 - ✅ Its remnants are **hidden beneath steam society**. Almost no one knows.
-- ❓ Is the AI still recording what happens now? (Raised by the childhood companion's death appearing as a memory.)
+- ✅ **The AI is still recording** what happens now, but it is **not aware that it's recording**
 - ❓ Why did it fail? Are any robots still around?
 
 → `world/cosmology.md` → *The Hidden Layer*
@@ -154,12 +154,11 @@ Details for each topic live in the linked files.
 
 | # | Ideology | What's locked |
 |---|----------|---------------|
-| 1st | New World | Met the childhood companion on the archaeology expedition. Rejected by the New World for **using ancient tools and refusing technology**. |
+| 1st | New World | Met the childhood companion on the archaeology expedition. **New World by upbringing and mindset** (educated, scientific, believes in discovery and reason), but **distrusts machines**, uses ancient tools, and refuses technology. The New World sees them as a **heretic among its own**. |
 | 2nd | Conflicted, Old World roots | Carries half of a split **fetish**. Knows about the betrayal and **stays anyway**. |
 | 3rd | Conflicted, New World roots | Carries the other half. **Broke their shared vow** (loyalty above any faction) for what they believed was a **greater good**, and **part of them is trapped inside the fetish**. |
 | 4th | Old World, firm | Joins **late**, already specialized. **Knows what the Organization really is** and reveals it gradually. |
 
-- ⚠️ **The 1st companion:** they're locked as **New World**, but they **refuse technology**, which sounds Old World
 - 🅿️ The "greater good" the 3rd companion chose
 
 → `characters/00-overview.md`
@@ -170,10 +169,10 @@ Details for each topic live in the linked files.
 
 1. ✅ **Playable prologue** in the village before the disaster (same map as the flooded village)
 2. ✅ The Organization triggers the **memory flood**
-3. ✅ Aftermath: the Organization steps in, the childhood companion introduces the 1st companion and is killed
+3. ✅ **Months pass.** The Organization steps in, the childhood companion introduces the 1st companion and is killed
 4. ✅ The protagonist **leaves the home hub city**
 
-- ❓ **How much time passes** between the disaster and the rest of the opening: days, months, or years?
+- ✅ **Months** pass between the disaster and the rest of the opening
 
 → `story/opening.md`
 
@@ -181,6 +180,5 @@ Details for each topic live in the linked files.
 
 ## Unresolved Conflicts (Fix These First)
 
-1. ⚠️ **The 1st companion:** New World, but refuses technology
-2. ⚠️ **`world/history.md`** still holds early assumptions from before the AI layer existed
-3. ⚠️ **The opening summary in `CLAUDE.md`** says the Unit is "hired by shadow governments and old-world loyalists." Nobody has confirmed who hires them since the Organization became the protagonist's patron.
+1. ⚠️ **`world/history.md`** still holds early assumptions from before the AI layer existed
+2. ⚠️ **The opening summary in `CLAUDE.md`** says the Unit is "hired by shadow governments and old-world loyalists." Nobody has confirmed who hires them since the Organization became the protagonist's patron.

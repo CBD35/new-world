@@ -65,7 +65,7 @@ All are strangers to the protagonist, and they work together because every one o
 
 - **How they know the childhood companion:** they met on a **college archaeology expedition** up a mountain to explore ruins.
 - **Why the New World rejects them:** they want to use **ancient tools** to discover things and **refuse technology**.
-- Open: how does someone who refuses technology fit "New World"? (See the session notes.)
+- **How they're New World (locked):** by **upbringing and mindset**. They're educated and scientific and believe in discovery and reason. They just distrust machines. The New World sees them as a **heretic among its own**.
 
 ## The 4th Companion (Old World)
 

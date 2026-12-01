@@ -144,6 +144,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-01 | **The protagonist witnesses the childhood companion's death, probably through a memory overlap** | Hides the murder inside the memory-flood phenomenon. |
 | 2026-12-01 | **The 1st companion met the childhood companion on a college archaeology expedition to mountain ruins** | The New World rejects them for using ancient tools and refusing technology. |
 | 2026-12-01 | **`CANON.md` created as the single source of current truth** | The user was losing track of decisions across sessions; the decision log is chronological and includes reversed decisions. |
+| 2026-12-01 | **Months pass between the disaster and the rest of the opening** | Gives the blame time to settle, the Organization time to shape the protagonist's memory, and the childhood companion time to grow suspicious. |
+| 2026-12-01 | **The 1st companion is New World by upbringing and mindset, but distrusts machines** | A heretic inside their own side. Resolves the conflict with refusing technology. |
+| 2026-12-01 | **The AI is still recording, but isn't aware that it's recording** | Explains how the childhood companion's murder can show through as a memory. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
