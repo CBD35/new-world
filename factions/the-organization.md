@@ -38,5 +38,5 @@ The Organization "confirms" the protagonist's guilt while presenting itself as t
 - How did the Organization dupe the childhood companion?
 - Why this village? What made it the target?
 - What does the Organization want to do with what it learned from the disaster?
-- **It hires the Residual Recovery Unit (locked).** Does it keep hiring them after the truth comes out?
+- **It hires the Residual Recovery Unit (locked).** Early on, every recovered artifact goes to it. As the truth comes out, the player gains real choices about where artifacts go. Afterward, the protagonist ends up either **working against it or working with it**. Whether that's the player's choice is open.
 - How does the protagonist first get connected to it? Through the Survivor, or separately?

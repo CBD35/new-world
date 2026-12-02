@@ -135,7 +135,10 @@ Details for each topic live in the linked files.
 - ✅ **1 protagonist + 4 companions.** Leadership is **earned** by recruiting (Mass Effect style). Everyone starts general and specializes. Departures are **permanent and painful**.
 - ✅ Team name **"Residual Recovery Unit"** (provisional)
 - ✅ **The Organization hires the Unit**
-- ❓ When the Unit recovers an artifact, who can it go to: the Organization, the New World, or back to the Old World? And does the Organization keep hiring them after the truth comes out?
+- ✅ **Who gets the artifacts changes over the story.** Early on, everything goes to the Organization. As the truth comes out, the player gains real choices about where artifacts go.
+- ✅ **After the truth comes out, the protagonist ends up either working against the Organization or working with it.**
+- ❓ Is that the player's choice, or does the story decide?
+- ❓ Early on, while every artifact goes to the Organization, the world tips only through how the player interprets each site (Environmental Deduction). Is that right?
 
 ### The Protagonist
 
