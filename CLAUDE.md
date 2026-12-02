@@ -4,7 +4,7 @@
 
 **The Residuals** — a 2D isometric tactical RPG (Godot 4) set in a world undergoing **Silent Industrialization**. Steam megacities and black-powder weaponry have pushed the Old World's subtle magic to the fringes. Magic exists now only as **Residuals** — invisible lingering energy clinging to ancient objects and tainted ruins. Beneath it all lie the hidden remnants of a collapsed **AI age** that came before the steam era (see `world/cosmology.md` → *The Hidden Layer*).
 
-You play a protagonist who gathers a **Residual Recovery Unit** of four outcast companions. The unit is hired by shadow governments and old-world loyalists to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
+You play a protagonist who gathers a **Residual Recovery Unit** of four outcast companions. The unit is hired by **the Organization** to find these artifacts before the New World's factories "refine" them into fuel. The core hook: **your deductions about what the physical clues mean literally rewrite the environment**, and those cumulative local choices spiral into one of three world-fates.
 
 **Design Heritage (openly acknowledged):** Dark Sun's high-lethality tactical combat; Arcanum's magic-vs-technology ideological friction; your own Shattered Lands (AD&D 2e, resource-based systems, grid combat via Godot). This is intentional creative scaffolding, not constraint.
 
@@ -149,6 +149,8 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-01 | **Months pass between the disaster and the rest of the opening** | Gives the blame time to settle, the Organization time to shape the protagonist's memory, and the childhood companion time to grow suspicious. |
 | 2026-12-01 | **The 1st companion is New World by upbringing and mindset, but distrusts machines** | A heretic inside their own side. Resolves the conflict with refusing technology. |
 | 2026-12-01 | **The AI is still recording, but isn't aware that it's recording** | Explains how the childhood companion's murder can show through as a memory. |
+| 2026-12-02 | **Mages held power in some cities, and some places used simple, non-mechanical technology** | Regional, not universal; fits the cascading landscape. Resolves the conflict in `world/history.md`. |
+| 2026-12-02 | **The Organization hires the Residual Recovery Unit** | Replaces the Gemini-era "shadow governments and old-world loyalists." |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

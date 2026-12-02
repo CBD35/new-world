@@ -41,14 +41,17 @@ See `world/cosmology.md` → *The Hidden Layer* for how the AI relates to magic.
 - Why did it fail on its own? (Some options: it consumed too much memory, it rewrote itself into incoherence, the robots broke down, it ran out of whatever powered it)
 - Does "Silent Industrialization" refer to the AI age, the steam era, or the whole arc? (**Parked**)
 
-## Earlier Notes on the Old World
+## Regional Variety in the Old World (Locked)
 
-A world where magic was overt and powerful. The exact structure depends on your answers about cosmology, but imagine:
+These hold **in certain cities and places, not everywhere**. That fits the cascading landscape, where different regions carry different eras.
 
-- Magic-users (mages, priests, shamans) held political and spiritual authority
+- **In some cities, magic-users (mages, priests, shamans) held political and spiritual power**
+- **Some places used simple, non-mechanical technology** (craft, agriculture, animal labor)
+
+### Unconfirmed Early Notes
+
 - Society was organized around Ley Nodes and sacred sites
-- Residuals were *common*, not hidden—energy flowed through the world
-- Technology existed but was simple, non-mechanical (craft, agriculture, animal labor)
+- Residuals were *common*, not hidden, and energy flowed through the world
 - The pace of life was slower, tied to seasons and cycles
 
 ### Key Questions to Develop

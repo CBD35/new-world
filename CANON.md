@@ -64,7 +64,7 @@ Details for each topic live in the linked files.
 6. ✅ **Now:** the steam-era New World pushes the Old World to the margins
 
 - 🅿️ What "Silent Industrialization" refers to: the AI age, the steam era, or the whole arc
-- ⚠️ `world/history.md` still has early, **unconfirmed** assumptions from before the AI was added (mages holding power, simple non-mechanical technology). They may no longer fit.
+- ✅ **Regional variety:** in some cities mages held power, and some places used simple, non-mechanical technology. These are local, not universal.
 
 → `world/history.md`
 
@@ -134,6 +134,8 @@ Details for each topic live in the linked files.
 
 - ✅ **1 protagonist + 4 companions.** Leadership is **earned** by recruiting (Mass Effect style). Everyone starts general and specializes. Departures are **permanent and painful**.
 - ✅ Team name **"Residual Recovery Unit"** (provisional)
+- ✅ **The Organization hires the Unit**
+- ❓ When the Unit recovers an artifact, who can it go to: the Organization, the New World, or back to the Old World? And does the Organization keep hiring them after the truth comes out?
 
 ### The Protagonist
 
@@ -178,7 +180,6 @@ Details for each topic live in the linked files.
 
 ---
 
-## Unresolved Conflicts (Fix These First)
+## Unresolved Conflicts
 
-1. ⚠️ **`world/history.md`** still holds early assumptions from before the AI layer existed
-2. ⚠️ **The opening summary in `CLAUDE.md`** says the Unit is "hired by shadow governments and old-world loyalists." Nobody has confirmed who hires them since the Organization became the protagonist's patron.
+None right now.

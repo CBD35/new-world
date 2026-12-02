@@ -44,7 +44,7 @@ More cities can be added later if needed.
 
 ### The New World Powers
 
-- **City Councils / Shadow Governments** — the political/mercantile entities that hire the Residual Recovery Unit to hunt artifacts
+- **City Councils / Shadow Governments** — political and mercantile powers. (The Gemini session had them hiring the Unit; **the Organization hires the Unit now**.)
 - **The Iron-Clad Inquisition** — elite bounty hunters (emerge as an escalation threat when the world tips Traditionalist)
 - **(TBD)** — who else drives industrialization?
 
@@ -53,7 +53,7 @@ More cities can be added later if needed.
 **Structure (locked):** **scattered communities with no central leadership**, possibly **looking for leadership to take hold.** Who might become that leader is open.
 
 
-- **Traditionalist Loyalists** — the faction that hires you to *return* artifacts to their ruins
+- **Traditionalist Loyalists** — want artifacts *returned* to their ruins. (The Gemini session had them hiring the Unit; **the Organization hires the Unit now**.)
 - **The Hollowed Spirits / Residual Wraiths** — the ghosts of destroyed sacred sites (emerge as an escalation threat when the world tips Industrialist)
 - **(TBD)** — who else represents the Old World?
 

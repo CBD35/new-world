@@ -38,5 +38,5 @@ The Organization "confirms" the protagonist's guilt while presenting itself as t
 - How did the Organization dupe the childhood companion?
 - Why this village? What made it the target?
 - What does the Organization want to do with what it learned from the disaster?
-- Is it one of the "shadow governments" that hires Residual Recovery Units, or something else?
+- **It hires the Residual Recovery Unit (locked).** Does it keep hiring them after the truth comes out?
 - How does the protagonist first get connected to it? Through the Survivor, or separately?
