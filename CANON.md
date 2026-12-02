@@ -137,8 +137,8 @@ Details for each topic live in the linked files.
 - ✅ **The Organization hires the Unit**
 - ✅ **Who gets the artifacts changes over the story.** Early on, everything goes to the Organization. As the truth comes out, the player gains real choices about where artifacts go.
 - ✅ **After the truth comes out, the protagonist ends up either working against the Organization or working with it.**
-- ❓ Is that the player's choice, or does the story decide?
-- ❓ Early on, while every artifact goes to the Organization, the world tips only through how the player interprets each site (Environmental Deduction). Is that right?
+- ✅ **Siding with or against the Organization is the player's choice, but contained:** both paths go through the same cities and missions, with different allies and motives, not two separate storylines.
+- ✅ **Early on, the world tips only through Environmental Deduction**, meaning how the player interprets each site. Artifact choices add to that once the truth starts coming out.
 
 ### The Protagonist
 

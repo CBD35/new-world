@@ -152,6 +152,8 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-02 | **Mages held power in some cities, and some places used simple, non-mechanical technology** | Regional, not universal; fits the cascading landscape. Resolves the conflict in `world/history.md`. |
 | 2026-12-02 | **The Organization hires the Residual Recovery Unit** | Replaces the Gemini-era "shadow governments and old-world loyalists." |
 | 2026-12-02 | **Artifact choices open up over the story; afterward the protagonist works against or with the Organization** | Early on, everything goes to the Organization. As the truth comes out, the player gains real choices about where artifacts go. Replaces the Gemini-era "City Council vs. ruin" choice. |
+| 2026-12-02 | **Siding with or against the Organization is the player's choice, kept contained** | Both paths share the same cities and missions, with different allies and motives, so the late game isn't built twice. |
+| 2026-12-02 | **Early on, the world tips only through Environmental Deduction** | The core mechanic carries the early game; artifact choices join in once the truth comes out. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
