@@ -82,6 +82,19 @@ Real-world model: a metro region where the main city's name covers its satellite
 ### Open Questions
 
 - **The protagonist has to leave the home hub city** to find other cities (locked). It isn't the Unit's base of operations.
+
+### What the Home Hub City Is Like (Locked)
+
+- **Vast, but it feels cramped**
+- **Multilayered**, with poor and rich districts, a seedy section, and **bars where people try to drown out their memories**
+- **Skill shops**
+- During the months after the flood, **the protagonist lives in a hole**
+- **The protagonist is treated as an outsider: shunned, but respected.** They know something people are afraid of, and people want a way out of it.
+
+#### Open Questions
+
+- What does the protagonist know that people fear? (The truth about memory floods? Something about the AI? Something they saw?)
+- Is its layering the same "going down means going back in time" stacking as other stacked regions?
 - What does the hub city think of the disaster? Was it a tragedy, a scandal, or something it would rather forget?
 - How is the village connected to the hub city: rail, road, industry, or shared Ley Node?
 

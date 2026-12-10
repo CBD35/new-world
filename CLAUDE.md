@@ -154,6 +154,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-02 | **Artifact choices open up over the story; afterward the protagonist works against or with the Organization** | Early on, everything goes to the Organization. As the truth comes out, the player gains real choices about where artifacts go. Replaces the Gemini-era "City Council vs. ruin" choice. |
 | 2026-12-02 | **Siding with or against the Organization is the player's choice, kept contained** | Both paths share the same cities and missions, with different allies and motives, so the late game isn't built twice. |
 | 2026-12-02 | **Early on, the world tips only through Environmental Deduction** | The core mechanic carries the early game; artifact choices join in once the truth comes out. |
+| 2026-12-10 | **The prologue doubles as the tutorial** | Explore home, meet the childhood companion, shop for the family's dinner, run into bullies, discover an anomaly near the shop that leads into the disaster. How the anomaly fits the Organization's role is an open conflict. |
+| 2026-12-10 | **The Organization shows up right after the flood, offering help** | |
+| 2026-12-10 | **The home hub city is vast but cramped and multilayered** | Poor and rich districts, a seedy section, bars where people drown out memories, skill shops. The protagonist lives in a hole, shunned but respected, and knows something people fear. |
+| 2026-12-10 | **The 1st companion is an archaeologist inspired by Indiana Jones** | |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

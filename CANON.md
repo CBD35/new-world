@@ -82,7 +82,7 @@ Details for each topic live in the linked files.
 
 | City | Group | Tier |
 |------|-------|------|
-| Protagonist's home hub city | City-state | 1 |
+| Protagonist's home hub city (vast but cramped, multilayered; the protagonist lives in a hole and is shunned but respected) | City-state | 1 |
 | Holy sacred city (archive and scholars; **wants to dominate**) | City-state | 1 |
 | Wild-land city | City-state | 2 |
 | Collapsed city | City-state | 2 |
@@ -159,7 +159,7 @@ Details for each topic live in the linked files.
 
 | # | Ideology | What's locked |
 |---|----------|---------------|
-| 1st | New World | Met the childhood companion on the archaeology expedition. **New World by upbringing and mindset** (educated, scientific, believes in discovery and reason), but **distrusts machines**, uses ancient tools, and refuses technology. The New World sees them as a **heretic among its own**. |
+| 1st | New World | **An archaeologist, inspired by Indiana Jones.** Met the childhood companion on the archaeology expedition. **New World by upbringing and mindset** (educated, scientific, believes in discovery and reason), but **distrusts machines**, uses ancient tools, and refuses technology. The New World sees them as a **heretic among its own**. |
 | 2nd | Conflicted, Old World roots | Carries half of a split **fetish**. Knows about the betrayal and **stays anyway**. |
 | 3rd | Conflicted, New World roots | Carries the other half. **Broke their shared vow** (loyalty above any faction) for what they believed was a **greater good**, and **part of them is trapped inside the fetish**. |
 | 4th | Old World, firm | Joins **late**, already specialized. **Knows what the Organization really is** and reveals it gradually. |
@@ -172,12 +172,14 @@ Details for each topic live in the linked files.
 
 ## 8. The Opening
 
-1. ✅ **Playable prologue** in the village before the disaster (same map as the flooded village)
+1. ✅ **Playable prologue** in the village before the disaster (same map as the flooded village). It doubles as the tutorial: explore home, meet the childhood companion, shop for the family's dinner, run into bullies, and discover an anomaly near the shop that leads into the disaster.
 2. ✅ The Organization triggers the **memory flood**
-3. ✅ **Months pass.** The Organization steps in, the childhood companion introduces the 1st companion and is killed
+3. ✅ The Organization **shows up right after the flood, offering help.** **Months pass.**, the childhood companion introduces the 1st companion and is killed
 4. ✅ The protagonist **leaves the home hub city**
 
 - ✅ **Months** pass between the disaster and the rest of the opening
+- ❓ The protagonist has a family. What happens to them in the flood?
+- ❓ What does the protagonist know that the hub city's people fear?
 
 → `story/opening.md`
 
@@ -185,4 +187,4 @@ Details for each topic live in the linked files.
 
 ## Unresolved Conflicts
 
-None right now.
+1. ⚠️ **The prologue's anomaly** "triggers the disaster," but the Organization caused it and the protagonist played no part. Is the anomaly the Organization's setup that goes off while the protagonist is there?

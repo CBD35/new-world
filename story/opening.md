@@ -13,6 +13,27 @@ The opening is the **first playable slice**: the smallest piece of the game wort
 
 The prologue and the flooded village are the **same place at two moments**. One village map can serve both, with the flooded version changed by the memory flood. That keeps the prologue affordable.
 
+## The Prologue (Locked)
+
+The prologue doubles as the **tutorial**: the player learns the controls while living an ordinary day.
+
+1. **Explore home**, the village before the disaster
+2. **Meet the childhood companion**
+3. **Go shopping** for the protagonist's family to make dinner
+4. **Run into bullies**
+5. **Discover an anomaly near the shop**, which leads into the disaster
+
+### Open Questions
+
+- ⚠️ **Conflict:** the anomaly "triggers the disaster," but it's locked that the Organization caused the disaster and the protagonist played no part. Does the protagonist's discovery set it off, or is the anomaly the Organization's setup, which goes off while the protagonist is there so it looks like they caused it?
+- Where does the protagonist's forbidden experimenting appear? In the prologue, or only as something that happened before it?
+- **The protagonist has a family.** What happens to them in the flood?
+- Who are the bullies, and do they matter later?
+
+## The Organization Arrives (Locked)
+
+**It shows up right after the flood, offering help.**
+
 ## The Childhood Companion's Death (Locked)
 
 **The protagonist witnesses it, probably through a memory overlap**: the murder shows through as a memory, the way other memories show through in the flooded village.

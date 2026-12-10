@@ -63,6 +63,8 @@ All are strangers to the protagonist, and they work together because every one o
 
 ## The 1st Companion (New World)
 
+- **An archaeologist, inspired by Indiana Jones**: a field adventurer who reads ruins and old objects
+
 - **How they know the childhood companion:** they met on a **college archaeology expedition** up a mountain to explore ruins.
 - **Why the New World rejects them:** they want to use **ancient tools** to discover things and **refuse technology**.
 - **How they're New World (locked):** by **upbringing and mindset**. They're educated and scientific and believe in discovery and reason. They just distrust machines. The New World sees them as a **heretic among its own**.
