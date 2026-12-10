@@ -19,15 +19,26 @@ The prologue doubles as the **tutorial**: the player learns the controls while l
 
 1. **Explore home**, the village before the disaster
 2. **Meet the childhood companion**
-3. **Go shopping** for the protagonist's family to make dinner
+3. **Go shopping for materials for the forbidden experiment** (mixing Old World and New World materials)
 4. **Run into bullies**
 5. **Discover an anomaly near the shop**, which leads into the disaster
 
 ### Open Questions
 
-- ⚠️ **Conflict:** the anomaly "triggers the disaster," but it's locked that the Organization caused the disaster and the protagonist played no part. Does the protagonist's discovery set it off, or is the anomaly the Organization's setup, which goes off while the protagonist is there so it looks like they caused it?
-- Where does the protagonist's forbidden experimenting appear? In the prologue, or only as something that happened before it?
-- **The protagonist has a family.** What happens to them in the flood?
+### The Anomaly (Locked)
+
+**The anomaly is the Organization's setup**: a Residual planted near a Ley Node. It goes off while the protagonist is there. **Because of the experiments, the protagonist believes it was their doing**, and the Organization keeps it that way **until later in the game, when the protagonist finds out they've been duped and used.**
+
+### After the Flood (Locked)
+
+- **The protagonist's family is changed by the flood.**
+- **The protagonist is the first person to live through this kind of disaster unchanged** and survive to tell about it. What they saw in the village is what the hub city's people fear.
+
+### Open Questions
+
+- How exactly is the family changed? (Memories overwritten, carrying other people's memories, not recognizing the protagonist?)
+- **Why was the protagonist unchanged?** Chance, something about them, or something the Organization did?
+- The childhood companion survived but was dying. Were they changed by the flood, and is that why they were dying?
 - Who are the bullies, and do they matter later?
 
 ## The Organization Arrives (Locked)

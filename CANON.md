@@ -146,6 +146,7 @@ Details for each topic live in the linked files.
 - ✅ Village was a **little-known suburb** of the home hub city (like Sector 7 under Midgar)
 - ✅ Was **experimenting with mixing Old and New World materials** (forbidden)
 - ✅ **Believes they caused the disaster. They didn't.** The Organization did, and shaped their memory.
+- ✅ **The first person to live through a memory flood unchanged**; their family was changed
 - ✅ Bad reputation; **must leave the home hub city**; the **neutral trade city** becomes their first new home
 
 ### The Childhood Companion (the "Survivor")
@@ -172,14 +173,16 @@ Details for each topic live in the linked files.
 
 ## 8. The Opening
 
-1. ✅ **Playable prologue** in the village before the disaster (same map as the flooded village). It doubles as the tutorial: explore home, meet the childhood companion, shop for the family's dinner, run into bullies, and discover an anomaly near the shop that leads into the disaster.
+1. ✅ **Playable prologue** in the village before the disaster (same map as the flooded village). It doubles as the tutorial: explore home, meet the childhood companion, shop for materials for the forbidden experiment, run into bullies, and discover an anomaly near the shop that leads into the disaster.
 2. ✅ The Organization triggers the **memory flood**
 3. ✅ The Organization **shows up right after the flood, offering help.** **Months pass.**, the childhood companion introduces the 1st companion and is killed
 4. ✅ The protagonist **leaves the home hub city**
 
 - ✅ **Months** pass between the disaster and the rest of the opening
-- ❓ The protagonist has a family. What happens to them in the flood?
-- ❓ What does the protagonist know that the hub city's people fear?
+- ✅ **The anomaly is the Organization's setup**, a Residual planted near a Ley Node, and it goes off while the protagonist is there. Because of the experiments, the protagonist believes they caused it, and the Organization keeps it that way until later in the game.
+- ✅ **The protagonist's family is changed by the flood**
+- ✅ **The protagonist is the first person to live through a memory flood unchanged.** What they saw is what the hub city's people fear.
+- ❓ Why was the protagonist unchanged? How exactly was the family changed? Was the childhood companion changed, and is that why they were dying?
 
 → `story/opening.md`
 
@@ -187,4 +190,4 @@ Details for each topic live in the linked files.
 
 ## Unresolved Conflicts
 
-1. ⚠️ **The prologue's anomaly** "triggers the disaster," but the Organization caused it and the protagonist played no part. Is the anomaly the Organization's setup that goes off while the protagonist is there?
+None right now.

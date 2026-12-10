@@ -158,6 +158,10 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-10 | **The Organization shows up right after the flood, offering help** | |
 | 2026-12-10 | **The home hub city is vast but cramped and multilayered** | Poor and rich districts, a seedy section, bars where people drown out memories, skill shops. The protagonist lives in a hole, shunned but respected, and knows something people fear. |
 | 2026-12-10 | **The 1st companion is an archaeologist inspired by Indiana Jones** | |
+| 2026-12-10 | **The anomaly is the Organization's setup; it goes off while the protagonist is there** | Because of the experiments, the protagonist believes they caused it, and the Organization keeps it that way until later in the game. Resolves the prologue conflict. |
+| 2026-12-10 | **The prologue includes the experiment: the protagonist shops for experiment materials** | Replaces shopping for the family's dinner. |
+| 2026-12-10 | **The protagonist's family is changed by the flood** | |
+| 2026-12-10 | **The protagonist is the first person to live through a memory flood unchanged** | This is what they know, and what the hub city's people fear. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

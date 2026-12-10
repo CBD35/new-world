@@ -93,7 +93,7 @@ Real-world model: a metro region where the main city's name covers its satellite
 
 #### Open Questions
 
-- What does the protagonist know that people fear? (The truth about memory floods? Something about the AI? Something they saw?)
+- **What the protagonist knows (locked):** what they saw in the village. They're the first person to live through a memory flood unchanged.
 - Is its layering the same "going down means going back in time" stacking as other stacked regions?
 - What does the hub city think of the disaster? Was it a tragedy, a scandal, or something it would rather forget?
 - How is the village connected to the hub city: rail, road, industry, or shared Ley Node?
