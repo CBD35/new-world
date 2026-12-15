@@ -121,6 +121,7 @@ Details for each topic live in the linked files.
 - ✅ **Duped the childhood companion** into encouraging the protagonist's experiments, which were purely a cover
 - ✅ **Shapes the protagonist's memory** so they genuinely remember causing the disaster
 - ✅ **Kills to protect the lie**
+- ✅ **Doesn't know why the protagonist survived unchanged, and wants to find out**
 - ✅ Knows **some** of the truth about the AI. **Wants to wake it and control it, most likely to control memories.**
 - ✅ Presents itself as **helping the village recover**; the protagonist trusts it
 - ✅ The **4th companion** reveals the truth about it **gradually**
@@ -185,7 +186,9 @@ Details for each topic live in the linked files.
 - ✅ **The protagonist was unchanged because the experiments protected them**, and that only worked because of **something about the protagonist themselves**
 - ✅ **The family carries other people's memories and doesn't recognize the protagonist**
 - ✅ **The childhood companion was changed too**, and was dying because they lacked the protagonist's quality
-- ❓ What is that something about the protagonist? Does the Organization know?
+- ✅ **The childhood companion was exposed to the experiment materials too**, but lacked the protagonist's quality
+- ✅ **The Organization doesn't know why the protagonist was unchanged, and wants to find out**
+- 🅿️ What the "something" about the protagonist is
 
 → `story/opening.md`
 

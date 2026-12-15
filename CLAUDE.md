@@ -169,6 +169,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-15 | **The protagonist was unchanged because the experiments protected them, which only worked because of something about the protagonist** | The Organization's cover story is what saved them. What that something is remains open. |
 | 2026-12-15 | **The family carries other people's memories and doesn't recognize the protagonist** | |
 | 2026-12-15 | **The childhood companion was changed by the flood and dying because they lacked the protagonist's quality** | |
+| 2026-12-15 | **The "something" about the protagonist is parked** | Keeps the central mystery open until it's needed. |
+| 2026-12-15 | **The Organization doesn't know why the protagonist was unchanged, and wants to find out** | A second reason, beyond the scapegoat, to keep the protagonist close. |
+| 2026-12-15 | **The childhood companion was exposed to the experiment materials too** | Same exposure, but without the protagonist's quality, so it didn't protect them. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

@@ -16,6 +16,10 @@ The protagonist had been experimenting with mixing Old World and New World mater
 
 **What it's really after is the AI.** The Organization knows *some* of the truth about the buried AI age, and the AI is its real goal. Its interest in the disaster (what caused it and how to exploit it) serves that goal. **It wants to wake the dormant AI and control it, most likely to control memories.** It sees the protagonist as a scapegoat and an asset, not someone to help.
 
+## What It Doesn't Know
+
+**It doesn't know why the protagonist survived the memory flood unchanged, and it wants to find out.** That's a second reason, beyond needing a scapegoat, to keep the protagonist close.
+
 ## Where It Sits
 
 **Spread across both sides, with agents everywhere.** It belongs to neither the New World nor the Old World.
