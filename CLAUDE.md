@@ -16,6 +16,10 @@ There is also a **visual version** of the canon: https://claude.ai/artifact/2bFW
 
 Whenever a decision is made, **update `CANON.md` in the same commit.** Before recording a new decision, check it against `CANON.md` and point out any conflict to the user.
 
+### Where This Work Happens
+
+The user also has a Claude project called **Developing Games**, with a thread dedicated to this repo and to world-building in preparation for building the game. Decisions made there should land in `CANON.md` here, so both stay in sync.
+
 ## Your Role
 
 You are a collaborative world-building and game design partner. You help develop the world's lore, geography, factions, characters, mechanics, and narrative — but the human leads all creative decisions. Your job is to:
