@@ -1,0 +1,289 @@
+<title>Residuals Canon Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference sheet for one creator's world
+   IDEA a field survey of overgrown ground: each topic is a branch, each decision a leaf, marked by status
+   PICTURE the tally board in the canopy band: one segmented bar per topic showing locked, open, parked, conflict
+   COLOUR canopy green ground band, white page, leaf green locked, brass open, iron red conflict, slate parked
+   TYPE Big Shoulders Display (stencilled industrial) + Inter
+   LAYOUT laptop: title and totals left, tally board right inside the band; phone: title, totals, tally stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1713);--ink:light-dark(#14201a,#e6ece7);--mute:light-dark(#56635b,#9fb0a6);--line:light-dark(#d9e0db,#25352d);--panel:light-dark(#f3f6f3,#15221c);--canopy:#173326;--canopy2:#21463a;--on:#eef4ef;--locked:light-dark(#2e7d4f,#5cc28a);--open:light-dark(#a8761a,#e3b24f);--conflict:light-dark(#c03a26,#ff7a63);--parked:light-dark(#6b7a86,#9aa8b3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--canopy);color:var(--on);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.top{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start}}
+h1{font:800 clamp(40px,6vw,64px)/1.02 "Big Shoulders Display",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 14px}
+.lede{font-size:17px;max-width:34em;margin:0 0 22px;color:#cfe0d5}
+.totals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tot{background:var(--canopy2);border-radius:10px;padding:12px 12px 10px}
+.tot b{display:block;font:800 clamp(30px,4vw,42px)/1 "Big Shoulders Display",Inter,sans-serif}
+.tot span{font-size:13px;color:#cfe0d5}
+.tally{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.4em;gap:12px;align-items:center;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:6px 8px;border-radius:8px;cursor:pointer;min-height:40px}
+.row:hover,.row:focus-visible{background:var(--canopy2);outline:none}
+.row .nm{font-weight:600;font-size:15px}
+.bar{display:flex;height:16px;border-radius:4px;overflow:hidden;background:#0d2219}
+.bar i{display:block;height:100%}
+.row .n{font-size:13px;color:#cfe0d5;text-align:right;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#cfe0d5;margin-top:10px;padding-left:8px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.tools{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:500 14px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:16px Inter,sans-serif;flex:1 1 14em;min-height:40px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--panel);color:var(--ink)}
+.conf{border-left:4px solid var(--conflict);background:var(--panel);border-radius:0 10px 10px 0;padding:16px 18px;margin-bottom:28px}
+.conf h2{margin:0 0 8px;font-size:20px}
+.conf ol{margin:0;padding-left:1.2em}
+.conf li{margin:6px 0}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+details.sec{border:1px solid var(--line);border-radius:12px;background:var(--bg);scroll-margin-top:84px}
+details.sec>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+details.sec>summary::-webkit-details-marker{display:none}
+summary h2{margin:0;font:800 26px/1.1 "Big Shoulders Display",Inter,sans-serif;letter-spacing:.005em}
+summary .meta{font-size:13px;color:var(--mute);white-space:nowrap}
+summary::after{content:"+";font-size:22px;color:var(--mute);margin-left:4px}
+details[open]>summary::after{content:"–"}
+.tree{list-style:none;margin:0;padding:0 18px 14px 30px;position:relative}
+.tree::before{content:"";position:absolute;left:24px;top:0;bottom:22px;border-left:2px solid var(--line)}
+.tree li{position:relative;padding:7px 0 7px 22px}
+.tree li::before{content:"";position:absolute;left:-6px;top:19px;width:20px;border-top:2px solid var(--line)}
+.mk{position:absolute;left:12px;top:13px;width:12px;height:12px;border-radius:50%}
+.mk.locked{background:var(--locked)}
+.mk.open{border:2.5px solid var(--open);background:var(--bg)}
+.mk.parked{background:var(--parked);border-radius:2px}
+.mk.conflict{width:0;height:0;border-radius:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid var(--conflict);left:11px;top:12px}
+.tag{font-size:12px;font-weight:600;margin-right:6px;white-space:nowrap}
+.tag.open{color:var(--open)}.tag.conflict{color:var(--conflict)}.tag.parked{color:var(--parked)}
+.src{font-size:13px;color:var(--mute);padding:0 18px 16px}
+.src code{font-size:13px;overflow-wrap:anywhere}
+.sub{margin:4px 18px 16px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr))}
+.card{background:var(--panel);border-radius:10px;padding:12px 14px}
+.card h3{margin:0 0 4px;font-size:15px}
+.card .side{font-size:13px;color:var(--mute);margin-bottom:6px}
+.card p{margin:0;font-size:15px}
+.scroll{overflow-x:auto;margin:0 18px 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.t1{font-weight:600;color:var(--locked);white-space:nowrap}
+.t2{color:var(--mute);white-space:nowrap}
+.empty{color:var(--mute);padding:8px 18px 16px;font-size:15px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:600px){.row{grid-template-columns:7.2em minmax(0,1fr) 2em;gap:8px}.totals{grid-template-columns:repeat(2,minmax(0,1fr))}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>The Residuals: canon map</h1>
+      <p class="lede">Everything that's true right now, by topic. Check here before making a new decision.</p>
+      <div class="totals" id="totals"></div>
+    </div>
+    <div>
+      <div class="tally" id="tally"></div>
+      <div class="key">
+        <span><i class="sw" style="background:var(--locked)"></i>Locked</span>
+        <span><i class="sw" style="background:var(--open)"></i>Open question</span>
+        <span><i class="sw" style="background:var(--parked)"></i>Parked</span>
+        <span><i class="sw" style="background:var(--conflict)"></i>Conflict</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tools band" style="padding-block:12px">
+  <div class="wrap">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="locked" aria-pressed="false">Locked</button>
+    <button class="chip" data-f="open" aria-pressed="false">Open</button>
+    <button class="chip" data-f="parked" aria-pressed="false">Parked</button>
+    <button class="chip" data-f="conflict" aria-pressed="false">Conflicts</button>
+    <input id="q" type="search" placeholder="Search decisions" aria-label="Search decisions">
+  </div>
+</div>
+
+<main class="band">
+  <div class="wrap">
+    <section class="conf" id="conf"></section>
+    <div class="grid" id="secs"></div>
+  </div>
+</main>
+
+<footer class="band" style="padding-top:0">
+  <div class="wrap">Updated 15 December 2026, from <code>CANON.md</code> in the new-world repository. Details for each topic are in the file named under it.</div>
+</footer>
+
+<script>
+{
+const L='locked',O='open',P='parked',C='conflict';
+const T=[
+{id:'game',name:'The game',file:'world/tone-and-identity.md',items:[
+[L,'The Residuals: a 2D isometric tactical RPG built in Godot 4'],
+[L,'Tone: melancholic and ominous. Hope comes only through deliberate player action. Nausicaä-inspired.'],
+[L,'Themes: the cost of change, obsolescence, the human cost, loss of identity'],
+[L,'Central image: an airplane hanging from a forest canopy, chopped in two, overgrown'],
+[L,'Core mechanic, Environmental Deduction: what the player concludes about physical clues rewrites the environment'],
+[L,'Regions tip toward the Old or New World, and the totals lead to three endings: Iron Silence, Verdant Reclamation, Fractured Era'],
+[P,'Detailed mechanics (deduction board, durability, numbers) wait until the world is done']]},
+{id:'cosmos',name:'Cosmology',file:'world/cosmology.md',items:[
+[L,'Residuals are imprints of memory and identity mixed with the world’s life force, held in physical objects'],
+[L,'Ley Nodes are thresholds between the world and those memories, often at the scars of great events'],
+[L,'A Residual meeting a Ley Node can be catastrophic, but only under certain conditions. The result is a memory flood.'],
+[L,'Flood memories come from the AI'],
+[L,'Earlier floods happened naturally, but the AI caused them. The Organization doesn’t know this.'],
+[L,'Magic is disappearing three ways: refined into fuel, driven out by machinery, and eroded by disbelief'],
+[L,'Magic is aware but only energy. Whether it’s conscious, and whether we should care for it, is a debate the game never settles.'],
+[O,'What exactly are the dangerous conditions?'],
+[O,'Is casting a spell consuming someone’s memory?']]},
+{id:'ai',name:'The hidden AI',file:'world/cosmology.md (The Hidden Layer)',items:[
+[L,'An AI age came before the steam era and failed on its own. It’s dormant, not destroyed.'],
+[L,'It began as a helpful tool, then rewrote people’s memories. Robots took over some areas.'],
+[L,'Magic came first, and the AI hijacked it by building data centers inside Residuals. Today’s “magic” is a tangle of both.'],
+[L,'Its remnants are hidden beneath steam society. Almost no one knows.'],
+[L,'It is still recording what happens now, without being aware that it’s recording'],
+[O,'Why did it fail? Are any robots still around?']]},
+{id:'history',name:'History',file:'world/history.md',items:[
+[L,'1. The beautiful Old World: parks, buildings, greenery, people and children out in the open'],
+[L,'2. The AI arrives as a helpful tool, and the beauty continues through this early phase'],
+[L,'3. The AI rewrites memories, robots take over some areas, and it builds data centers inside Residuals'],
+[L,'4. The AI age collapses on its own and goes dormant'],
+[L,'5. The steam era rises on top, forgetting what came before'],
+[L,'6. Now: the steam-era New World pushes the Old World to the margins'],
+[P,'What “Silent Industrialization” refers to: the AI age, the steam era, or the whole arc'],
+[L,'Regional variety: in some cities mages held power, and some places used simple, non-mechanical technology. Local, not universal.']]},
+{id:'geo',name:'Geography',file:'world/geography.md, world/cities.md',cities:true,items:[
+[L,'A continent with 13 cities: 12 known, plus a hidden Old World city'],
+[L,'The eras cascade: some regions are a single era, some are stacked (going down means going back in time), and some collapsed into a mix'],
+[L,'Collapses came mainly from natural disasters, wars, and memory floods'],
+[L,'AI remnants are concentrated at Ley Nodes and wild places, with a few under stacked cities'],
+[L,'The protagonist visits every city. Two cities per group are fully playable.'],
+[P,'A city that collapsed because of the AI’s failure']]},
+{id:'factions',name:'Factions',file:'factions/00-overview.md',items:[
+[L,'City-states govern themselves, the league shares a council, and company cities are run by companies stronger than any government'],
+[L,'The holy sacred city wants to dominate the continent but doesn’t have control yet'],
+[L,'The Old World is scattered communities with no leader, possibly looking for one'],
+[L,'The neutral trade city is secretly controlled by someone'],
+[L,'Someone knows more about the AI than the Organization does'],
+[P,'Who controls the trade city, who knows more, and who might lead the Old World'],
+[O,'The Iron-Clad Inquisition, Hollowed Spirits, and City Councils are names from the Gemini session, not yet developed'],
+[O,'Old World loyalists and City Councils no longer hire the Unit. What role do they play now?']]},
+{id:'org',name:'The Organization',file:'factions/the-organization.md',items:[
+[L,'Spread across both sides, with agents everywhere'],
+[L,'Deliberately caused the village’s memory flood and framed the protagonist'],
+[L,'Duped the childhood companion into encouraging the protagonist’s experiments, which were purely a cover'],
+[L,'Shapes the protagonist’s memory, so they genuinely remember causing the disaster'],
+[L,'Kills to protect the lie'],
+[L,'Knows some of the truth about the AI. Wants to wake it and control it, most likely to control memories.'],
+[L,'Shows up right after the flood offering help, and the protagonist trusts it'],
+[L,'The 4th companion reveals the truth about it gradually'],
+[O,'Why this village? What is it called? How did it dupe the childhood companion?']]},
+{id:'chars',name:'Characters',file:'characters/00-overview.md',companions:true,items:[
+[L,'One protagonist and four companions. Leadership is earned by recruiting, Mass Effect style. Departures are permanent and painful.'],
+[L,'Team name “Residual Recovery Unit” (provisional)'],
+[L,'The Organization hires the Unit'],
+[L,'Who gets the artifacts changes over the story. Early on, everything goes to the Organization. As the truth comes out, the player gains real choices.'],
+[L,'After the truth comes out, the protagonist ends up either working against the Organization or working with it'],
+[L,'Siding with or against the Organization is the player’s choice, kept contained: both paths share the same cities and missions, with different allies and motives'],
+[L,'Early on, the world tips only through Environmental Deduction. Artifact choices join in once the truth comes out.'],
+[L,'Protagonist: gender chosen by the player; background partly defined'],
+[L,'Protagonist’s village was a little-known suburb of the home hub city, like Sector 7 under Midgar'],
+[L,'Protagonist was experimenting with mixing Old and New World materials, which is forbidden'],
+[L,'Protagonist believes they caused the disaster. They didn’t.'],
+[L,'Protagonist is the first person to live through a memory flood unchanged. What they saw is what the hub city’s people fear.'],
+[L,'Why the protagonist was unchanged: the forbidden experiments protected them, and the protection only worked because of something about the protagonist themselves'],
+[O,'What is that something about the protagonist?'],
+[L,'Protagonist must leave the home hub city. The neutral trade city becomes their first new home.'],
+[L,'Childhood companion: duped into encouraging the experiments; dying and suspicious; introduces the 1st companion, then is killed before revealing the truth'],
+[L,'The protagonist witnesses that death, probably through a memory overlap'],
+[P,'The “greater good” the 3rd companion chose']]},
+{id:'opening',name:'The opening',file:'story/opening.md',items:[
+[L,'1. A playable prologue in the village before the disaster, on the same map as the flooded village. It doubles as the tutorial: explore home, meet the childhood companion, shop for materials for the forbidden experiment, run into bullies, discover an anomaly near the shop.'],
+[L,'The anomaly is the Organization’s setup, a Residual planted near a Ley Node. It goes off while the protagonist is there. Because of the experiments, the protagonist believes they caused it, and the Organization keeps it that way until later in the game.'],
+[L,'The protagonist’s family is changed by the flood'],
+[L,'The family carries other people’s memories and doesn’t recognize the protagonist'],
+[L,'The childhood companion was changed too, and was dying because they lacked whatever protects the protagonist'],
+[L,'2. The Organization triggers the memory flood'],
+[L,'3. Months pass. The Organization steps in, and the childhood companion introduces the 1st companion and is killed.'],
+[L,'4. The protagonist leaves the home hub city']]}];
+
+const COMP=[
+['1st companion','New World','An archaeologist, inspired by Indiana Jones. Met the childhood companion on a college archaeology expedition to mountain ruins. New World by upbringing and mindset, but distrusts machines and uses ancient tools. A heretic among their own.'],
+['2nd companion','Conflicted, Old World roots','Carries half of a split fetish. Knows about the betrayal and stays anyway.'],
+['3rd companion','Conflicted, New World roots','Carries the other half. Broke their shared vow, loyalty above any faction, for a greater good. Part of them is trapped inside the fetish.'],
+['4th companion','Old World, firm','Joins late, already specialized. Knows what the Organization really is and reveals it gradually.']];
+
+const CITIES=[
+['Home hub city','City-state',1,'Vast but cramped, multilayered; bars where people drown out memories. The protagonist lives in a hole, shunned but respected.'],
+['Holy sacred city','City-state',1,'Archive and scholars; wants to dominate'],
+['Wild-land city','City-state',2,''],
+['Collapsed city','City-state',2,''],
+['Hidden Old World city','City-state',2,'Optional to find; very rewarding'],
+['Steam megacity','League',1,'Anchors the league'],
+['Garrison city','League',1,'The league’s military'],
+['Farming city','League',2,''],
+['Port city','League',2,''],
+['Neutral trade city','Company',1,'Secretly controlled; first new home'],
+['Refinery city','Company',1,'Residuals refined into fuel'],
+['Stacked city','Company',2,''],
+['Logging city','Company',2,'']];
+
+const LABEL={locked:'Locked',open:'Open',parked:'Parked',conflict:'Conflict'};
+const ORDER=[L,O,P,C];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const count=(items,s)=>items.filter(i=>i[0]===s).length;
+const all=T.flatMap(t=>t.items);
+
+document.getElementById('totals').innerHTML=ORDER.map(s=>`<div class="tot"><b>${count(all,s)}</b><span>${LABEL[s]}</span></div>`).join('');
+
+document.getElementById('tally').innerHTML=T.map(t=>{
+  const n=t.items.length;
+  const segs=ORDER.map(s=>{const c=count(t.items,s);return c?`<i style="width:${c/n*100}%;background:var(--${s})" title="${c} ${LABEL[s].toLowerCase()}"></i>`:''}).join('');
+  return `<button class="row" data-go="${t.id}"><span class="nm">${esc(t.name)}</span><span class="bar">${segs}</span><span class="n">${n}</span></button>`;
+}).join('');
+
+const confs=T.flatMap(t=>t.items.filter(i=>i[0]===C).map(i=>[t.name,i[1]]));
+document.getElementById('conf').innerHTML=confs.length?`<h2>${confs.length} conflict${confs.length===1?'':'s'} to settle first</h2><ol>${confs.map(c=>`<li><strong>${esc(c[0])}:</strong> ${esc(c[1])}</li>`).join('')}</ol>`:`<h2>No conflicts right now</h2><p style="margin:0">Everything locked fits together. Open questions are marked in each topic below.</p>`;
+
+let filter='all',query='';
+const secs=document.getElementById('secs');
+function render(){
+  const q=query.trim().toLowerCase();
+  const keep=i=>(filter==='all'||i[0]===filter)&&(!q||i[1].toLowerCase().includes(q));
+  secs.innerHTML=T.map(t=>{
+    const items=t.items.filter(keep);
+    const showExtra=filter==='all'||filter==='locked';
+    const qm=s=>!q||s.toLowerCase().includes(q);
+    const comps=t.companions&&showExtra?COMP.filter(c=>qm(c.join(' '))):[];
+    const cities=t.cities&&showExtra?CITIES.filter(c=>qm(c.join(' '))):[];
+    if(!items.length&&!comps.length&&!cities.length&&(q||filter!=='all'))return '';
+    const lis=items.map(i=>`<li><span class="mk ${i[0]}" aria-hidden="true"></span>${i[0]!==L?`<span class="tag ${i[0]}">${LABEL[i[0]]}</span>`:''}${esc(i[1])}</li>`).join('');
+    const comp=comps.length?`<div class="sub">${comps.map(c=>`<div class="card"><h3>${esc(c[0])}</h3><div class="side">${esc(c[1])}</div><p>${esc(c[2])}</p></div>`).join('')}</div>`:'';
+    const city=cities.length?`<div class="scroll"><table><thead><tr><th>City</th><th>Group</th><th>Tier</th><th>Note</th></tr></thead><tbody>${cities.map(c=>`<tr><td>${esc(c[0])}</td><td>${esc(c[1])}</td><td class="${c[2]===1?'t1':'t2'}">${c[2]===1?'1, playable':'2, visit'}</td><td>${esc(c[3])}</td></tr>`).join('')}</tbody></table></div>`:'';
+    const meta=ORDER.map(s=>[s,count(t.items,s)]).filter(x=>x[1]).map(x=>`${x[1]} ${LABEL[x[0]].toLowerCase()}`).join(', ');
+    return `<details class="sec" id="s-${t.id}" open><summary><h2>${esc(t.name)}</h2><span class="meta">${meta}</span></summary>${lis?`<ul class="tree">${lis}</ul>`:''}${comp}${city}<div class="src">Details: <code>${esc(t.file)}</code></div></details>`;
+  }).join('')||'<p class="empty">Nothing matches.</p>';
+}
+render();
+
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
+  filter=b.dataset.f;
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  render();
+}));
+document.getElementById('q').addEventListener('input',e=>{query=e.target.value;render();});
+document.getElementById('tally').addEventListener('click',e=>{
+  const b=e.target.closest('.row');if(!b)return;
+  if(filter!=='all'||query){filter='all';query='';document.getElementById('q').value='';document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.f==='all')));render();}
+  const s=document.getElementById('s-'+b.dataset.go);if(s){s.open=true;s.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+});
+}
+</script>
