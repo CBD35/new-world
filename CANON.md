@@ -146,7 +146,7 @@ Details for each topic live in the linked files.
 - ✅ Village was a **little-known suburb** of the home hub city (like Sector 7 under Midgar)
 - ✅ Was **experimenting with mixing Old and New World materials** (forbidden)
 - ✅ **Believes they caused the disaster. They didn't.** The Organization did, and shaped their memory.
-- ✅ **The first person to live through a memory flood unchanged**; their family was changed
+- ✅ **The first person to live through a memory flood unchanged**, protected by the experiments plus something about who they are. Their family was changed and doesn't recognize them.
 - ✅ Bad reputation; **must leave the home hub city**; the **neutral trade city** becomes their first new home
 
 ### The Childhood Companion (the "Survivor")
@@ -182,7 +182,10 @@ Details for each topic live in the linked files.
 - ✅ **The anomaly is the Organization's setup**, a Residual planted near a Ley Node, and it goes off while the protagonist is there. Because of the experiments, the protagonist believes they caused it, and the Organization keeps it that way until later in the game.
 - ✅ **The protagonist's family is changed by the flood**
 - ✅ **The protagonist is the first person to live through a memory flood unchanged.** What they saw is what the hub city's people fear.
-- ❓ Why was the protagonist unchanged? How exactly was the family changed? Was the childhood companion changed, and is that why they were dying?
+- ✅ **The protagonist was unchanged because the experiments protected them**, and that only worked because of **something about the protagonist themselves**
+- ✅ **The family carries other people's memories and doesn't recognize the protagonist**
+- ✅ **The childhood companion was changed too**, and was dying because they lacked the protagonist's quality
+- ❓ What is that something about the protagonist? Does the Organization know?
 
 → `story/opening.md`
 

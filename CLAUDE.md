@@ -12,7 +12,7 @@ You play a protagonist who gathers a **Residual Recovery Unit** of four outcast 
 
 **Read `CANON.md` first.** It lists only what is currently true, by topic, with open questions and unresolved conflicts. The decision log below is the history of how things changed.
 
-There is also a **visual version** of the canon: https://claude.ai/artifact/2bFWJuK5qRouBbcUU7174V. When `CANON.md` changes, republish that artifact to the same URL (read it first with the Artifact tool if its source isn't in this session).
+There is also a **visual version** of the canon: https://claude.ai/artifact/2bFWJuK5qRouBbcUU7174V. Its source is **`reference/canon-map.html`**. When `CANON.md` changes, edit that file and republish it to the same URL.
 
 Whenever a decision is made, **update `CANON.md` in the same commit.** Before recording a new decision, check it against `CANON.md` and point out any conflict to the user.
 
@@ -162,6 +162,9 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-10 | **The prologue includes the experiment: the protagonist shops for experiment materials** | Replaces shopping for the family's dinner. |
 | 2026-12-10 | **The protagonist's family is changed by the flood** | |
 | 2026-12-10 | **The protagonist is the first person to live through a memory flood unchanged** | This is what they know, and what the hub city's people fear. |
+| 2026-12-15 | **The protagonist was unchanged because the experiments protected them, which only worked because of something about the protagonist** | The Organization's cover story is what saved them. What that something is remains open. |
+| 2026-12-15 | **The family carries other people's memories and doesn't recognize the protagonist** | |
+| 2026-12-15 | **The childhood companion was changed by the flood and dying because they lacked the protagonist's quality** | |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 

@@ -36,9 +36,15 @@ The prologue doubles as the **tutorial**: the player learns the controls while l
 
 ### Open Questions
 
-- How exactly is the family changed? (Memories overwritten, carrying other people's memories, not recognizing the protagonist?)
-- **Why was the protagonist unchanged?** Chance, something about them, or something the Organization did?
-- The childhood companion survived but was dying. Were they changed by the flood, and is that why they were dying?
+- **The family (locked):** they **carry other people's memories** and **don't recognize the protagonist**.
+- **Why the protagonist was unchanged (locked):** **the forbidden experiments protected them**, and that protection only worked because of **something about the protagonist themselves**. The Organization's cover story is what saved them, which it never planned for.
+- **The childhood companion (locked):** **was changed too**, and was **dying because they lacked whatever protects the protagonist**.
+
+### Open Questions
+
+- What is that "something" about the protagonist? (It could connect to the AI, or to whoever knows more than the Organization.)
+- Does the Organization know why the protagonist was unchanged? Is that why it wants to keep them close?
+- Was the childhood companion also exposed to the experiment materials, but without the protagonist's quality?
 - Who are the bullies, and do they matter later?
 
 ## The Organization Arrives (Locked)

@@ -30,8 +30,8 @@ All are strangers to the protagonist, and they work together because every one o
 - **The Organization's hold:** They "confirm" the protagonist's guilt and present themselves as the ones helping the village recover. The protagonist trusts the very group that destroyed their home and framed them.
 - **The cause:** The disaster involved a **Residual** and a **Ley Node** coming together under dangerous conditions (see `/world/cosmology.md`).
 - Uncovering what really happened runs through the whole story. The 4th companion helps reveal it.
-- **Unchanged by the flood:** the first person to live through a memory flood unchanged and tell about it. Why is open.
-- **Family:** changed by the flood.
+- **Unchanged by the flood:** the first person to live through a memory flood unchanged and tell about it. **The forbidden experiments protected them, and that only worked because of something about the protagonist themselves.** What that something is remains open.
+- **Family:** changed by the flood. They carry other people's memories and don't recognize the protagonist.
 - **Gender:** Chosen by the player
 - **Partially defined:** The world knows them by a bad reputation. The player doesn't choose that part. What the player does choose is who they become while trying to repair it and redeem themselves.
 - **Home:** Their village was a little-known suburb of a major hub city (see `/world/geography.md`).
@@ -44,6 +44,7 @@ All are strangers to the protagonist, and they work together because every one o
 - Survived the village disaster
 - Introduces the protagonist to the 1st companion
 - **Unknowingly set up the cover.** The Organization duped them into encouraging the protagonist's forbidden experiments.
+- **Changed by the flood**, and dying because they lacked whatever protects the protagonist.
 - **Dying, and suspicious.** After the disaster they're dying and start to suspect something is off. **They're killed before they can reveal the truth.**
 - **Met the 1st companion on a college archaeology expedition** to mountain ruins.
 - **The protagonist witnesses the death, probably through a memory overlap** (see `/story/opening.md`).
