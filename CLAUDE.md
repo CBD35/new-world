@@ -16,6 +16,10 @@ There is also a **visual version** of the canon: https://claude.ai/artifact/2bFW
 
 Whenever a decision is made, **update `CANON.md` in the same commit.** Before recording a new decision, check it against `CANON.md` and point out any conflict to the user.
 
+### Saving and Merging
+
+This environment can't push to `main` directly, so changes go to a working branch and reach `main` through a pull request. **The user has given standing permission for Claude to merge its own pull requests** at the end of each round of changes, so `main` always holds the latest canon. Other tools, including the user's Developing Games project, read `main`.
+
 ### Where This Work Happens
 
 The user also has a Claude project called **Developing Games**, with a thread dedicated to this repo and to world-building in preparation for building the game. Decisions made there should land in `CANON.md` here, so both stay in sync.
@@ -172,6 +176,7 @@ Track major creative decisions and the reasoning behind them. This prevents revi
 | 2026-12-15 | **The "something" about the protagonist is parked** | Keeps the central mystery open until it's needed. |
 | 2026-12-15 | **The Organization doesn't know why the protagonist was unchanged, and wants to find out** | A second reason, beyond the scapegoat, to keep the protagonist close. |
 | 2026-12-15 | **The childhood companion was exposed to the experiment materials too** | Same exposure, but without the protagonist's quality, so it didn't protect them. |
+| 2026-12-15 | **Claude merges its own pull requests** | Standing permission from the user, so `main` is always current for anything that reads it. |
 | 2026-10-14 | **Protagonist gender is player-chosen** | Supports the partially defined, player-shaped protagonist. |
 | 2026-10-14 | **The Unexpected Pair are bound by a split fetish** | Each carries half. A vow made over the object binds them, and part of one of them lives inside it. |
 
