@@ -42,9 +42,9 @@ The prologue doubles as the **tutorial**: the player learns the controls while l
 
 ### Open Questions
 
-- What is that "something" about the protagonist? (It could connect to the AI, or to whoever knows more than the Organization.)
-- Does the Organization know why the protagonist was unchanged? Is that why it wants to keep them close?
-- Was the childhood companion also exposed to the experiment materials, but without the protagonist's quality?
+- **The childhood companion was exposed to the experiment materials too (locked)**, but without the protagonist's quality, so the materials didn't protect them.
+- **The Organization doesn't know why the protagonist was unchanged, and wants to find out (locked).** That's another reason it keeps the protagonist close.
+- 🅿️ What the "something" about the protagonist is: **parked**.
 - Who are the bullies, and do they matter later?
 
 ## The Organization Arrives (Locked)

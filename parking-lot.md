@@ -13,6 +13,7 @@ Good ideas that aren't needed yet. They're saved here so they don't get lost and
 - **Who secretly controls the neutral trade city.** The company itself, the Organization hiding inside it, or someone else.
 - **Who knows more about the AI than the Organization.**
 - **Who might become the scattered Old World's leader.**
+- **The "something" about the protagonist** that let the experiments protect them from the memory flood. Neither the protagonist nor the Organization knows what it is.
 
 ## Names
 
