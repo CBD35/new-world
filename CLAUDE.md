@@ -20,6 +20,8 @@ Whenever a decision is made, **update `CANON.md` in the same commit.** Before re
 
 This environment can't push to `main` directly, so changes go to a working branch and reach `main` through a pull request. **The user has given standing permission for Claude to merge its own pull requests** at the end of each round of changes, so `main` always holds the latest canon. Other tools, including the user's Developing Games project, read `main`.
 
+Open these pull requests as **ready for review, not drafts**: this environment can't take a pull request out of draft, and a draft can't be merged. **Reset the working branch to `main` only after GitHub confirms the merge.**
+
 ### Where This Work Happens
 
 The user also has a Claude project called **Developing Games**, with a thread dedicated to this repo and to world-building in preparation for building the game. Decisions made there should land in `CANON.md` here, so both stay in sync.
